@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Netanjahu will Eisenkot den Vortritt lassen",
+   "topline": "Mögliche Rotationsregierung in Israel",
+   "text": "Netanjahu hat Eisenkot angeboten, dass er als Erster das Amt des Regierungschefs übernehmen könne.",
+   "date": "2026-11-29T02:43:27.359+01:00"
+  },
+  {
+   "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
+   "topline": "Stärke 5,0",
+   "text": "Ein Erdbeben der Stärke 5.0 hat Kalifornien erschüttert.",
+   "date": "2026-11-29T02:42:59.509+01:00"
+  },
+  {
    "title": "New York feiert 100. Thanksgiving-Parade nach",
    "topline": "Verschoben wegen Unwetters",
    "text": "New Yorks Thanksgiving-Parade wurde wegen eines Sturms verlegt. Nun stiegen 100 Ballonfiguren in die Luft.",
@@ -11,18 +23,6 @@
    "topline": "Krieg gegen die Ukraine",
    "text": "Das russische Verteidigungsministerium meldete den Abschuss von mehr als 1.200 ukrainischen Drohnen.",
    "date": "2026-11-28T19:08:12.763+01:00"
-  },
-  {
-   "title": "Krawalle bei Protesten in Albanien",
-   "topline": "Demonstration gegen Regierung",
-   "text": "Tausende Menschen haben in Tirana den Rücktritt und die Inhaftierung des Premierministers Rama gefordert.",
-   "date": "2026-11-28T16:50:05.319+01:00"
-  },
-  {
-   "title": "Seegerichtshof weist Antrag Argentiniens ab",
-   "topline": "Ölförderung vor Falklandinseln",
-   "text": "Dass Argentinien die Inseln im Südatlantik für sich beanspruche, reiche als Begründung nicht aus.",
-   "date": "2026-11-28T16:45:16.661+01:00"
   }
  ],
  "region": [
@@ -56,20 +56,8 @@
  },
  "geschichte": [
   {
-   "year": 1986,
-   "text": "In der Republik China (Taiwan) wird der Taroko-National­park eingerichtet."
-  },
-  {
-   "year": 1986,
-   "text": "Die Ägyptologin Elizabeth Thomas stirbt."
-  },
-  {
-   "year": 1881,
-   "text": "In Wien kommt der Schriftsteller Stefan Zweig (Sternstunden der Mensch­heit, Die Welt von Gestern, Schachnovelle) zur Welt."
-  },
-  {
-   "year": 1821,
-   "text": "Panama erklärt seine Unabhängigkeit von Spanien und tritt Groß­kolumbien bei."
+   "year": 1626,
+   "text": "Ernst von Mans­feld, einer der führenden Söldner­generale im Kampf gegen den habs­burgischen Kaiser und dessen Verbündete, kommt ums Leben."
   }
  ]
 }
