@@ -1,75 +1,58 @@
 {
  "welt": [
   {
-   "title": "Merz zu Papstaudienz in Rom eingetroffen",
-   "topline": "Treffen im Vatikan",
-   "text": "Als erster katholischer Bundeskanzler seit fast 30 Jahren wird Merz heute vom Papst empfangen.",
-   "date": "2026-11-30T10:55:34.462+01:00"
+   "title": "Nawrocki stoppt Lockerung des Abtreibungsrechts",
+   "topline": "Polens Präsident",
+   "text": "Polens Abtreibungsgesetze zählen zu den strengsten Europas. Die Tusk-Regierung wollte eine Lockerung erreichen.",
+   "date": "2026-11-30T21:15:22.005+01:00"
   },
   {
-   "title": "Kim zu Staatsbesuch in China erwartet",
-   "topline": "Nordkoreas Machthaber",
-   "text": "Kim wird zum Staatsbesuch von Xi empfangen. Ein Zeichen für zuletzt verbesserte Beziehungen.",
-   "date": "2026-11-30T10:47:52.978+01:00"
+   "title": "Spanien hat den \"Überlebenskünstler\" abgewählt",
+   "topline": "Niederlage für Sánchez",
+   "text": "Pedro Sánchez hat die Wahl in Spanien verloren, das Land rückt nach rechts - Erkenntnisse zum Wahlausgang.",
+   "date": "2026-11-30T20:22:09.793+01:00"
   },
   {
-   "title": "Anti-Sánchez und politischer Verwalter",
-   "topline": "Alberto Núñez Feijóo",
-   "text": "Im zweiten Anlauf könnte der 65-jährige Alberto Núnez Feijóo nun Spaniens Regierungschef werden.",
-   "date": "2026-11-30T10:16:27.997+01:00"
+   "title": "Differenzen nur beim EU-Haushalt",
+   "topline": "Kanzler Merz in Rom",
+   "text": "Nach seiner Audienz bei Papst Leo hat Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni getroffen.",
+   "date": "2026-11-30T18:48:59.842+01:00"
   },
   {
-   "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
-   "topline": "Ministerpräsident Sánchez abgewählt",
-   "text": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei klar vorne.",
-   "date": "2026-11-30T10:06:09.009+01:00"
+   "title": "\"Wir sind nicht vorbereitet genug\"",
+   "topline": "Fünfter Kriegswinter in der Ukraine",
+   "text": "Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen?",
+   "date": "2026-11-30T18:37:32.713+01:00"
   }
  ],
  "region": [
   {
-   "title": "Brand in Studentenwohnheim: Polizei ermittelt gegen Bewohner",
+   "title": "Stieftochter missbraucht: Verurteilter 44-Jähriger legt Revision ein",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-11-30T10:55:27.618+01:00"
+   "date": "2026-11-30T21:59:43.292+01:00"
   },
   {
-   "title": "Ohne Gemeindehaus: Kirche in Braunschweig wird Begegnungsort",
+   "title": "\"Erst prüfen, dann teilen\": Experte warnt vor russischen Kampagnen",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-11-30T10:55:08.846+01:00"
+   "date": "2026-11-30T21:57:03.349+01:00"
   },
   {
-   "title": "Nach Streit: Unbekannter sticht Mann Messer in den Rücken",
+   "title": "Northeim: Tausende am Abend ohne Strom",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-11-30T10:53:13.164+01:00"
+   "date": "2026-11-30T20:12:49.655+01:00"
   },
   {
-   "title": "Millionenförderung: Offshore Drone Campus in Cuxhaven wächst",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-11-30T10:45:57.416+01:00"
+   "date": "2026-11-30T20:01:59.694+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0957
+  "eurusd": 1.0894
  },
- "geschichte": [
-  {
-   "year": 1976,
-   "text": "Siegfried Haag, führendes Mit­glied der zweiten RAF-Generation, wird bei einer Verkehrs­kontrolle verhaftet."
-  },
-  {
-   "year": 1676,
-   "text": "Die Hamburger Feuer­kasse, die welt­weit erste Feuer­versicherung, wird gegründet."
-  },
-  {
-   "year": 1601,
-   "text": "In London hält die seit 1558 regierende Elisabeth I. eine Thron­rede, die sich als ihr letzter öffent­licher Auf­tritt erweisen wird."
-  },
-  {
-   "year": 1526,
-   "text": "Giovanni dalle Bande Nere, der letzte große italienische Söldner­führer, stirbt."
-  }
- ]
+ "geschichte": []
 }
