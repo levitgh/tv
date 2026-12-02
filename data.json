@@ -1,58 +1,63 @@
 {
  "welt": [
   {
-   "title": "Pistorius besucht Soldaten in Litauen",
-   "topline": "Bundeswehr an der NATO-Ostflanke",
-   "text": "Seit diesem Jahr sind deutsche Bundeswehrsoldaten zum Schutz der NATO-Ostflanke in Litauen stationiert.",
-   "date": "2026-12-01T12:48:47.146+01:00"
+   "title": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei sechs Menschen getötet.",
+   "date": "2026-12-02T11:39:40.985+01:00"
   },
   {
-   "title": "US-Gericht verbietet Auktion für Tiefseebergbau",
-   "topline": "Niederlage für Präsident Trump",
-   "text": "Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Eine US-Richterin in Hawaii untersagte dies.",
-   "date": "2026-12-01T11:05:14.091+01:00"
+   "title": "Verbot von KI für Nacktbilder tritt in Kraft",
+   "topline": "EU verschärft KI-Gesetz",
+   "text": "Ab heute gilt das verschärfte EU-Gesetz gegen die Nutzung für KI für die Erstellung sexualisierter Deepfakes.",
+   "date": "2026-12-02T10:32:55.475+01:00"
   },
   {
-   "title": "Nordkoreas Machthaber Kim in Peking",
-   "topline": "Erster Staatsbesuch in China",
-   "text": "Kim Jong Un ist nicht das erste Mal in China - es ist aber sein erster Staatsbesuch im Nachbarland.",
-   "date": "2026-12-01T10:06:04.549+01:00"
+   "title": "John-Wayne-Flughafen wird umbenannt",
+   "topline": "Jahrelange Debatte über Rassismus",
+   "text": "Seit Jahren läuft eine Debatte über die rassistischen Aussagen des verstorbenen Schauspielers John Wayne.",
+   "date": "2026-12-02T09:17:07.308+01:00"
   },
   {
-   "title": "Behörden warnen vor lebensbedrohlichen Überschwemmungen",
-   "topline": "Los Angeles",
-   "text": "In Los Angeles wird angesichts eines Sturms mehr Regen erwartet als sonst im ganzen Dezember.",
-   "date": "2026-12-01T08:44:17.205+01:00"
+   "title": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs",
+   "topline": "Huang vor dem US-Kongress",
+   "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt.",
+   "date": "2026-12-02T07:32:51.498+01:00"
   }
  ],
  "region": [
   {
-   "title": "Tierquälerei? Toter Trauerschwan in Bad Gandersheim gefunden",
+   "title": "NATO-Einsatz: Soldaten aus Wittmund überwachen Luftraum im Baltikum",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-01T12:59:54.986+01:00"
+   "date": "2026-12-02T11:58:53.257+01:00"
   },
   {
-   "title": "Tödlicher Messerangriff: Prozess gegen Verwandte des Opfers gestartet",
+   "title": "Einbruch in Café: Verdächtiger versteckt sich im Kühlschrank",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-01T12:58:01.548+01:00"
+   "date": "2026-12-02T11:58:03.914+01:00"
   },
   {
-   "title": "Busfahrer von Jugendlichen angegriffen und mit Messer bedroht",
+   "title": "Fliegerhorst: Zu viel Blei und Sprengstoff-Rückstände im Grundwasser",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-01T12:52:00.017+01:00"
+   "date": "2026-12-02T11:30:16.454+01:00"
   },
   {
-   "title": "Rotorblatt-Transport: Bus stößt mit Windradflügel zusammen",
+   "title": "Nach Messerstich in Rücken in Osnabrück: Tatverdächtiger identifiziert",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-01T12:40:20.069+01:00"
+   "date": "2026-12-02T11:27:19.809+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0894
+  "eurusd": 1.0907
  },
- "geschichte": []
+ "geschichte": [
+  {
+   "year": 1851,
+   "text": "Ein Staatsstreich des franzö­sischen Präsi­denten Charles-Louis-Napoléon Bonaparte läutet das Ende der Zweiten Republik ein."
+  }
+ ]
 }
