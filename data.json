@@ -1,63 +1,71 @@
 {
  "welt": [
   {
-   "title": "Vatikan mahnt deutsche Orden zu besserer Prävention",
-   "topline": "Missbrauch in der Kirche",
-   "text": "Der Päpstlichen Kinderschutzkommission fehlt es unter anderem an Kontrolle und zeitgemäßen Richtlinien.",
-   "date": "2026-12-03T14:11:14.168+01:00"
+   "title": "Mindestens 62 Tote bei Ausschreitungen in Papua",
+   "topline": "Indonesien",
+   "text": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt.",
+   "date": "2026-12-04T09:22:30.773+01:00"
   },
   {
-   "title": "Was New Yorks Muslime nach 9/11 durchmachen mussten",
-   "topline": "Bedrohungen und Festnahmen",
-   "text": "Nach dem 11. September wurden viele Muslime in New York angefeindet, verhaftet oder ausspioniert.",
-   "date": "2026-12-03T13:46:17.440+01:00"
+   "title": "Oppositionspolitiker González wieder in Venezuela",
+   "topline": "Nach zwei Jahren Exil",
+   "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Nun ist er zurück in seiner Heimat.",
+   "date": "2026-12-04T08:49:50.295+01:00"
   },
   {
-   "title": "Nepal erklärt Tausende Vermisste für tot",
-   "topline": "Nach Flutkatastrophe im August",
-   "text": "Angehörige hatten gefordert, Vermisste für tot zu erklären. Nun hat Nepal Gesetze geändert, um das zu ermöglichen.",
-   "date": "2026-12-03T12:35:05.131+01:00"
+   "title": "Trump geht auf Distanz zu Huang",
+   "topline": "Spionage-Affäre um Nvidia-Chef",
+   "text": "Huang musste sich kritischen Fragen im US-Senat stellen - Trump scheint von dem Nvidia-Chef nun abzurücken.",
+   "date": "2026-12-04T08:01:05.924+01:00"
   },
   {
-   "title": "Bundesregierung bestellt russischen Botschafter ein",
-   "topline": "Angriff nahe deutscher Botschaft in Kiew",
-   "text": "Das Gebäude der deutschen Botschaft in Kiew wurde durch einen Drohneneinschlag am Mittwoch beschädigt.",
-   "date": "2026-12-03T12:08:42.443+01:00"
+   "title": "Ex-Präsident Vucic ruft zu Wahlboykott auf",
+   "topline": "Serbien",
+   "text": "Serbiens frühere Regierungspartei SNS will keinen Kandidaten ins Rennen ums Präsidentenamt schicken.",
+   "date": "2026-12-04T07:36:33.958+01:00"
   }
  ],
  "region": [
   {
-   "title": "Fünf Milliarden Euro Umsatz: Niedersächsischer Küsten-Tourismus wächst",
+   "title": "Bahnhof Oldenburg: Erste sanierte Stahlträger montiert",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-03T14:35:55.657+01:00"
+   "date": "2026-12-04T08:56:18.993+01:00"
   },
   {
-   "title": "Mann stirbt bei Brand in Hölingen: Kein Hinweis auf eine Straftat",
+   "title": "Lkw mit 6.000 Liter Speiseöl in Flammen: Brand auf A1-Rastplatz",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-03T14:25:57.570+01:00"
+   "date": "2026-12-04T09:24:45.552+01:00"
   },
   {
-   "title": "750.000 Euro Förderung: Land hilft 16 Projekten gegen Kinderarmut",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-03T14:18:21.930+01:00"
+   "date": "2026-12-04T09:24:31.755+01:00"
   },
   {
-   "title": "Rat in Hannover: Steht die Koalition vor Weihnachten?",
+   "title": "Schwerer Unfall auf B402 bei Bippen: Paar stirbt - Polizei ermittelt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-03T13:57:54.620+01:00"
+   "date": "2026-12-04T09:21:31.203+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0856
+  "eurusd": 1.0827
  },
  "geschichte": [
   {
    "year": 1926,
-   "text": "In Berlin stirbt Siegfried Jacobsohn, Gründer und Heraus­geber der Welt­bühne."
+   "text": "Das von Walter Gropius entworfene Bau­haus­gebäude in Dessau wird als neues Schulungs­gebäude des Staatlichen Bau­hauses einge­weiht."
+  },
+  {
+   "year": 1886,
+   "text": "Der Mathe­matiker Ludwig Bieberbach, Begründer der national­sozialis­tischen Deutschen Mathe­matik, kommt zur Welt."
+  },
+  {
+   "year": 1676,
+   "text": "Die Schlacht bei Lund, eine der blutigsten im Scho­nischen Krieg, endet mit einem Sieg Schwedens über Dänemark."
   }
  ]
 }
