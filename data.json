@@ -1,54 +1,54 @@
 {
  "welt": [
   {
-   "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-   "topline": "Huang-Befragung im Kongress",
-   "text": "Die Protokolle der nicht-öffentlichen Befragungen von Huang im US-Kongress sind mehr als 250 Seiten lang.",
-   "date": "2026-12-05T05:56:08.380+01:00"
-  },
-  {
    "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
    "topline": "Pilot soll gerettet worden sein",
-   "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt.",
-   "date": "2026-12-05T03:31:52.321+01:00"
+   "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt.",
+   "date": "2026-12-05T16:57:47.184+01:00"
   },
   {
-   "title": "Flugzeug wirft kritische Flugblätter über Havanna ab",
-   "topline": "Kuba",
-   "text": "Medienberichten zufolge steckt ein Kanadier hinter der Aktion, der später in den USA gelandet sein soll.",
-   "date": "2026-12-05T03:03:03.212+01:00"
+   "title": "Mehr als 600.000 russische Soldaten in der Ukraine getötet",
+   "topline": "Schätzung des britischen Geheimdienstes",
+   "text": "Der Krieg in der Ukraine dauert nun seit fast fünf Jahren an. An der Front kommt Russland kaum voran.",
+   "date": "2026-12-05T16:27:46.883+01:00"
   },
   {
-   "title": "Gibt Russland wirklich alle Informationen weiter?",
-   "topline": "Nach Vorfall in Atomforschungsanlage",
-   "text": "Russland versichert, der Vorfall im Atom-Institut stelle keine Gefahr dar - Forscher sind aber misstrauisch.",
-   "date": "2026-12-05T00:04:32.366+01:00"
+   "title": "Am Tag der Trauer tötet Russland weitere Zivilisten",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Durch russische Angriffe wurden in Kiew vier Menschen getötet und zahlreiche verletzt.",
+   "date": "2026-12-05T15:49:53.309+01:00"
+  },
+  {
+   "title": "Geiselnahme an Kupfermine in Pakistan",
+   "topline": "Mindestens fünf Tote",
+   "text": "In Pakistans Unruheregion Belutschistan wurden in einer Mine Menschen als Geiseln genommen.",
+   "date": "2026-12-05T13:48:00.762+01:00"
   }
  ],
  "region": [
   {
-   "title": "Lüneburger Trial-Fahrer tritt bei \"Wetten, dass..?\" an",
+   "title": "NATO-Truppen auf der Autobahn: So würde der Aufmarsch ablaufen",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-05T07:42:00.000+01:00"
+   "date": "2026-12-05T14:50:33.641+01:00"
   },
   {
-   "title": "Senioren-WG auf dem Bauernhof: Im Alter leben wie in einer Großfamilie",
-   "topline": "",
-   "text": "",
-   "date": "2026-12-05T07:00:00.199+01:00"
-  },
-  {
-   "title": "Cloppenburg: Geflügelpest in zwei weiteren Putenzuchtbetrieben",
+   "title": "Haus nach Brand einsturzgefährdet: Ein Mensch wird weiter vermisst",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-04T21:54:38.132+01:00"
+   "date": "2026-12-05T13:16:48.338+01:00"
   },
   {
-   "title": "Krankgeschriebener Lehrer: Durfte er für die AfD arbeiten?",
+   "title": "Brand in Bremen: Mehrere Garagen und Autos beschädigt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-04T21:45:55.142+01:00"
+   "date": "2026-12-05T11:34:01.520+01:00"
+  },
+  {
+   "title": "\"Ghost Pairing\": Polizei warnt vor WhatsApp-Betrugsmasche",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-05T11:10:34.415+01:00"
   }
  ],
  "markt": {
