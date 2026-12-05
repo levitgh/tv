@@ -1,33 +1,45 @@
 {
  "welt": [
   {
+   "title": "Warum der Fall Hasan so kontrovers diskutiert wird",
+   "topline": "Todesstrafe in den USA",
+   "text": "Fragen und Antworten zur Todesstrafe gegen Nidal Hasan.",
+   "date": "2026-12-05T22:11:37.871+01:00"
+  },
+  {
+   "title": "Dann eben ein Berg und ein Wald",
+   "topline": "John Wayne als Namenspate",
+   "text": "Nach Rassismus-Vorwürfen war zuvor der Name des Schauspielers von einem kalifornischen Flughafen entfernt worden.",
+   "date": "2026-12-05T19:50:56.929+01:00"
+  },
+  {
+   "title": "26 Tote bei Feuer in Autobahntunnel",
+   "topline": "Katastrophe im Süden Chinas",
+   "text": "Die meisten Opfer saßen in einem Bus, der durch den brennenden brennenden Auflieger blockiert wurde.",
+   "date": "2026-12-05T17:01:48.151+01:00"
+  },
+  {
    "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
    "topline": "Pilot soll gerettet worden sein",
    "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt.",
    "date": "2026-12-05T16:57:47.184+01:00"
-  },
-  {
-   "title": "Mehr als 600.000 russische Soldaten in der Ukraine getötet",
-   "topline": "Schätzung des britischen Geheimdienstes",
-   "text": "Der Krieg in der Ukraine dauert nun seit fast fünf Jahren an. An der Front kommt Russland kaum voran.",
-   "date": "2026-12-05T16:27:46.883+01:00"
-  },
-  {
-   "title": "Am Tag der Trauer tötet Russland weitere Zivilisten",
-   "topline": "Krieg gegen die Ukraine",
-   "text": "Durch russische Angriffe wurden in Kiew vier Menschen getötet und zahlreiche verletzt.",
-   "date": "2026-12-05T15:49:53.309+01:00"
-  },
-  {
-   "title": "Geiselnahme an Kupfermine in Pakistan",
-   "topline": "Mindestens fünf Tote",
-   "text": "In Pakistans Unruheregion Belutschistan wurden in einer Mine Menschen als Geiseln genommen.",
-   "date": "2026-12-05T13:48:00.762+01:00"
   }
  ],
  "region": [
   {
-   "title": "NATO-Truppen auf der Autobahn: So würde der Aufmarsch ablaufen",
+   "title": "Trial-Fahrer Oskar gewinnt seine Wette bei \"Wetten, dass..?\"",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-05T21:32:47.743+01:00"
+  },
+  {
+   "title": "Ehrenamtliche aus ganz Niedersachsen treffen sich in Hannover",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-05T18:14:21.077+01:00"
+  },
+  {
+   "title": "NATO-Truppen auf der Autobahn: So würde ein Aufmarsch ablaufen",
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-05T14:50:33.641+01:00"
@@ -37,18 +49,6 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-05T13:16:48.338+01:00"
-  },
-  {
-   "title": "Brand in Bremen: Mehrere Garagen und Autos beschädigt",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-05T11:34:01.520+01:00"
-  },
-  {
-   "title": "\"Ghost Pairing\": Polizei warnt vor WhatsApp-Betrugsmasche",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-05T11:10:34.415+01:00"
   }
  ],
  "markt": {
