@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "Pakistanische Armee beendet Geiselnahme bei Mine",
+   "topline": "Acht Arbeiter getötet",
+   "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet.",
+   "date": "2026-12-06T04:04:03.327+01:00"
+  },
+  {
    "title": "Warum der Fall Hasan so kontrovers diskutiert wird",
    "topline": "Todesstrafe in den USA",
    "text": "Fragen und Antworten zur Todesstrafe gegen Nidal Hasan.",
@@ -17,12 +23,6 @@
    "topline": "Katastrophe im Süden Chinas",
    "text": "Die meisten Opfer saßen in einem Bus, der durch den brennenden brennenden Auflieger blockiert wurde.",
    "date": "2026-12-05T17:01:48.151+01:00"
-  },
-  {
-   "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-   "topline": "Pilot soll gerettet worden sein",
-   "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt.",
-   "date": "2026-12-05T16:57:47.184+01:00"
   }
  ],
  "region": [
@@ -30,7 +30,7 @@
    "title": "Trial-Fahrer Oskar gewinnt seine Wette bei \"Wetten, dass..?\"",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-05T21:32:47.743+01:00"
+   "date": "2026-12-05T23:44:08.319+01:00"
   },
   {
    "title": "Ehrenamtliche aus ganz Niedersachsen treffen sich in Hannover",
@@ -56,16 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1956,
-   "text": "Die ecuadorianische Anwältin, Schriftstellerin und Politikerin Rosalía Arteaga kommt zur Welt."
+   "year": 1976,
+   "text": "João Goulart, von 1961 bis zur Absetzung durch einen Militär­putsch 1964 Präsident Brasiliens, stirbt."
   },
   {
-   "year": 1926,
-   "text": "In Giverny stirbt Claude Monet, einer der bekanntesten Maler des Impressionismus."
+   "year": 1921,
+   "text": "In London wird der Anglo-Irische Vertrag zur Beendigung des Irischen Unabhängig­keitskriegs unterzeichnet."
   },
   {
-   "year": 1766,
-   "text": "Das Auktionshaus Christie’s in London führt erst­mals eine Auktion durch."
+   "year": 1846,
+   "text": "An der Opéra-Comique in Paris erfolgt die konzertante Urauf­führung von Hector Berlioz’ La damnation de Faust."
   }
  ]
 }
