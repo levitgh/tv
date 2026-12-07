@@ -1,31 +1,37 @@
 {
  "welt": [
   {
+   "title": "\"Der Himmel war voller Flugzeuge\"",
+   "topline": "85 Jahre nach Pearl-Harbor-Angriff",
+   "text": "Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff.",
+   "date": "2026-12-07T03:05:29.743+01:00"
+  },
+  {
+   "title": "USA für Absturz von Kampfjet verantwortlich",
+   "topline": "Straße von Hormus",
+   "text": "Das US-Militär hat offenbar einen eigenen Kampfjet über der Straße von Hormus abgeschossen.",
+   "date": "2026-12-07T01:03:43.095+01:00"
+  },
+  {
+   "title": "Die Welt rüstet weiter auf",
+   "topline": "Bericht zur Rüstungsindustrie",
+   "text": "Das Stockholmer Friedensforschungsinstitut hat die Umsätze der größten Rüstungskonzerne 2025 ausgewertet.",
+   "date": "2026-12-07T00:03:13.779+01:00"
+  },
+  {
    "title": "Eisenkot meldet Regierungsbildung in Israel",
    "topline": "Einigung auf Koalition verkündet",
    "text": "Israel steht vor einem Machtwechsel: Ex-Militärchef Eisenkot teilte mit, er habe eine Koalition geschmiedet.",
    "date": "2026-12-06T21:10:48.661+01:00"
-  },
-  {
-   "title": "Le Pen und Meloni suchen Schulterschluss",
-   "topline": "Treffen in Rom",
-   "text": "Freundinnen waren Le Pen und Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden.",
-   "date": "2026-12-06T20:40:24.212+01:00"
-  },
-  {
-   "title": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
-   "topline": "Drohnenangriff in Saudi-Arabien",
-   "text": "Am Samstag hatte die Huthi-Miliz gedroht, den Turm anzugreifen - nun wurde er offenbar getroffen.",
-   "date": "2026-12-06T20:08:47.163+01:00"
-  },
-  {
-   "title": "Mindestens 80 Tote bei Angriffen in Nigeria",
-   "topline": "Opfer überwiegend Christen",
-   "text": "Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
-   "date": "2026-12-06T19:46:04.771+01:00"
   }
  ],
  "region": [
+  {
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-06T23:32:41.616+01:00"
+  },
   {
    "title": "Türen und Herzen öffnen: Nikolaus beschenkt Lkw-Fahrer auf A33",
    "topline": "Niedersachsen",
@@ -43,12 +49,6 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-06T17:07:38.865+01:00"
-  },
-  {
-   "title": "2.500 Menschen feiern mit der jüdischen Gemeinde das Chanukka-Fest",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-06T16:50:30.922+01:00"
   }
  ],
  "markt": {
@@ -56,16 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1976,
-   "text": "João Goulart, von 1961 bis zur Absetzung durch einen Militär­putsch 1964 Präsident Brasiliens, stirbt."
+   "year": 1951,
+   "text": "In Frankfurt am Main werden die Farb­werke Hoechst im Zuge der Entflechtung der 1925 entstandenen I.G. Farben wieder­gegründet."
   },
   {
-   "year": 1921,
-   "text": "In London wird der Anglo-Irische Vertrag zur Beendigung des Irischen Unabhängig­keitskriegs unterzeichnet."
+   "year": 1876,
+   "text": "Karl Friedrich Wilhelm Wander gibt den letzten von ihm selbst fertig­gestellten Band seines Deutschen Sprichwörter-Lexikons heraus."
   },
   {
-   "year": 1846,
-   "text": "An der Opéra-Comique in Paris erfolgt die konzertante Urauf­führung von Hector Berlioz’ La damnation de Faust."
+   "year": 1801,
+   "text": "Johann Nestroy, bedeutendster Dramatiker des Alt-Wiener Volkstheaters, kommt zur Welt."
   }
  ]
 }
