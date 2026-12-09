@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "\"Zweifellos die letzte Warnstufe\"",
+   "topline": "EU-Reaktionen auf Siegmund-Wahl",
+   "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede.",
+   "date": "2026-12-08T19:42:12.163+01:00"
+  },
+  {
    "title": "Syrien richtet sich langsam wieder auf",
    "topline": "Zwei Jahre nach Assad-Sturz",
    "text": "Groß war der Jubel, als 2024 Assad gestürzt wurde. Doch der Wiederaufbau Syriens geht nur langsam voran.",
@@ -17,47 +23,41 @@
    "topline": "Ab Mai 2027 für unter 16-Jährige",
    "text": "Die Regierung von Premier Burnham will dazu ein neues Gesetz einbringen - es soll aber Ausnahmen geben.",
    "date": "2026-12-08T09:06:21.352+01:00"
-  },
-  {
-   "title": "Putin, Handel und viel Schnee",
-   "topline": "Wadephul in China",
-   "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Moskau und den Handel:",
-   "date": "2026-12-08T08:55:55.663+01:00"
   }
  ],
  "region": [
   {
-   "title": "Nach Fund von menschlichen Knochen an der A1: Toter identifiziert",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-08T14:09:16.922+01:00"
-  },
-  {
-   "title": "Baumfällarbeiten: Messeschnellweg in Hannover am Sonntag gesperrt",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-08T14:05:13.979+01:00"
-  },
-  {
    "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-08T13:59:05.235+01:00"
+   "date": "2026-12-08T22:49:25.865+01:00"
   },
   {
    "title": "AfD-Ministerpräsident: Niedersachsen blickt besorgt nach Sachsen-Anhalt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-08T13:45:42.756+01:00"
+   "date": "2026-12-08T22:01:00.014+01:00"
+  },
+  {
+   "title": "Sechs Jahre Grundschule? Neue Debatte in Niedersachsen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-08T20:32:37.637+01:00"
+  },
+  {
+   "title": "Waffen und Glücksspiel: Objekte in Oldenburg durchsucht",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-08T20:28:58.193+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0865
+  "eurusd": 1.0846
  },
  "geschichte": [
   {
-   "year": 1951,
-   "text": "Mit einem Staatsakt wird die Deutsche Bau­akademie in Ost-Berlin eröffnet; erster Präsident ist Kurt Liebknecht."
+   "year": 1956,
+   "text": "In der Schweiz kommt es zum vorerst letzten auto­freien Sonntag."
   }
  ]
 }
