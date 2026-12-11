@@ -1,54 +1,54 @@
 {
  "welt": [
   {
-   "title": "Mehr sauberes Wasser - auch dank KI?",
-   "topline": "UN-Konferenz",
-   "text": "Zugang zu sauberem Wasser - viele Staaten sind von diesem Ziel noch weit entfernt.",
-   "date": "2026-12-10T17:11:10.562+01:00"
+   "title": "Wirbelsturm \"Kaani\" erreicht die Malediven",
+   "topline": "Starker Regen und meterhohe Wellen",
+   "text": "Der Wirbelsturm \"Kaani\" hat in der Nacht die Malediven erreicht. Er brachte meterhohe Wellen und starke Regenfälle mit sich.",
+   "date": "2026-12-11T09:05:07.617+01:00"
   },
   {
-   "title": "Putin gibt sich siegessicher und will Kämpfe fortsetzen",
-   "topline": "Jahrespressekonferenz in Russland",
-   "text": "Putin gibt sich siegessicher im Krieg gegen die Ukraine - die Einnahme des Donbass sei \"unausweichlich\".",
-   "date": "2026-12-10T16:50:03.139+01:00"
+   "title": "Raketenangriffe auf Kiew - Südbrücke getroffen",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Auch in anderen ukrainischen Regionen griff Russland die Infrastruktur an.",
+   "date": "2026-12-11T07:08:38.175+01:00"
   },
   {
-   "title": "EU verschiebt Gipfel zu Haushalt",
-   "topline": "Treffen in zweiter Januarhälfte",
-   "text": "Bis Ende des Jahres sollte eine Einigung erzielt werden. Doch daraus wird nichts.",
-   "date": "2026-12-10T15:26:52.497+01:00"
+   "title": "Israel zwischen \"Heilung\" und Kampfansage",
+   "topline": "Neue Regierung Eisenkot",
+   "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament.",
+   "date": "2026-12-11T05:15:44.809+01:00"
   },
   {
-   "title": "Militärtransporte sollen im Krisenfall Vorfahrt haben",
-   "topline": "EU-Einigung zu Truppenverlegung",
-   "text": "Die EU will Militärtransporte beschleunigen. Im Krisenfall sollen sie Vorrang im Verkehrsnetz erhalten.",
-   "date": "2026-12-10T12:34:44.863+01:00"
+   "title": "Eisenkot ist neuer Regierungschef Israels",
+   "topline": "Nach Vertrauensabstimmung",
+   "text": "Gadi Eisenkot hat die Vertrauensabstimmung im Parlament mit 58 zu 50 Stimmen gewonnen.",
+   "date": "2026-12-11T01:12:56.414+01:00"
   }
  ],
  "region": [
   {
-   "title": "\"Organ mit Power\": 29-Jähriger spricht über sein neues Herz",
+   "title": "S-Bahn Hannover-Hameln: Strecke wegen Oberleitungsstörung gesperrt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-10T17:30:14.375+01:00"
+   "date": "2026-12-11T09:15:19.054+01:00"
   },
   {
-   "title": "Fall Yashar G.: CDU will Aktenfreigabe doch nicht einklagen",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-10T17:14:59.204+01:00"
+   "date": "2026-12-11T09:05:38.122+01:00"
   },
   {
-   "title": "Angriff auf Professor: Verdächtiger festgenommen",
+   "title": "Tödlicher Unfall auf B493 bei Küsten: Zwei Menschen sterben",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-10T17:12:57.787+01:00"
+   "date": "2026-12-11T08:59:45.223+01:00"
   },
   {
-   "title": "Einbruchserie in Wolfsburg: Unbekannte stehlen einen Tresor",
+   "title": "Nach Strafanzeige: Ratsfrau Klebe-Politze gibt Ämter ab",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-10T16:39:44.005+01:00"
+   "date": "2026-12-11T08:50:59.644+01:00"
   }
  ],
  "markt": {
@@ -56,8 +56,20 @@
  },
  "geschichte": [
   {
+   "year": 1946,
+   "text": "Die General­versammlung der Vereinten Nationen beschließt die Gründung des Kinder­hilfs­werks UNICEF."
+  },
+  {
    "year": 1926,
-   "text": "Aristide Briand und Gustav Stresemann erhalten für ihre Rolle beim Zustande­kommen der Verträge von Locarno den Friedens­nobel­preis."
+   "text": "Die Blues­sängerin Big Mama Thornton, Original­inter­pretin des Rock-’n’-Roll-Klassikers Hound Dog, kommt zur Welt."
+  },
+  {
+   "year": 1886,
+   "text": "Der Londoner Fuß­ball­verein FC Arsenal absolviert unter dem Namen „Dial Square“ sein erstes Fuß­ball­spiel."
+  },
+  {
+   "year": 1826,
+   "text": "Maria Leopoldine von Österreich, als Ehefrau Peters I. Königin von Portugal und Kaiserin von Brasilien, stirbt."
   }
  ]
 }
