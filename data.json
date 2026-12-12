@@ -1,75 +1,79 @@
 {
  "welt": [
   {
-   "title": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-   "topline": "Starker Regen und meterhohe Wellen",
-   "text": "Der Wirbelsturm \"Kaani\" hat in der Nacht die Malediven erreicht. Er brachte meterhohe Wellen und starke Regenfälle mit sich.",
-   "date": "2026-12-11T09:05:07.617+01:00"
-  },
-  {
-   "title": "Raketenangriffe auf Kiew - Südbrücke getroffen",
+   "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
    "topline": "Krieg gegen die Ukraine",
-   "text": "Auch in anderen ukrainischen Regionen griff Russland die Infrastruktur an.",
-   "date": "2026-12-11T07:08:38.175+01:00"
+   "text": "Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
+   "date": "2026-12-11T22:31:20.106+01:00"
   },
   {
-   "title": "Israel zwischen \"Heilung\" und Kampfansage",
-   "topline": "Neue Regierung Eisenkot",
-   "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament.",
-   "date": "2026-12-11T05:15:44.809+01:00"
+   "title": "EU verbannt russische Teams aus Sportwettbewerben",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Das sieht ein neues Sanktionspaket vor, auf das sich Vertreter der EU-Staaten in Brüssel verständigten.",
+   "date": "2026-12-11T19:47:14.909+01:00"
   },
   {
-   "title": "Eisenkot ist neuer Regierungschef Israels",
-   "topline": "Nach Vertrauensabstimmung",
-   "text": "Gadi Eisenkot hat die Vertrauensabstimmung im Parlament mit 58 zu 50 Stimmen gewonnen.",
-   "date": "2026-12-11T01:12:56.414+01:00"
+   "title": "Ein anderer Ton, aber noch keine Wende",
+   "topline": "Nach Regierungswechsel in Israel",
+   "text": "Der neue israelische Premier Eisenkot verspricht Versöhnung und Verlässlichkeit - doch seine Minderheitsregierung steht vor einer Zerreißprobe.",
+   "date": "2026-12-11T17:43:06.826+01:00"
+  },
+  {
+   "title": "Tote bei Angriffen auf Busse - Autoexplosion in Kiew",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen; die Justiz geht von Terror aus.",
+   "date": "2026-12-11T16:31:26.724+01:00"
   }
  ],
  "region": [
   {
-   "title": "S-Bahn Hannover-Hameln: Strecke wegen Oberleitungsstörung gesperrt",
+   "title": "Hand in Hand für Norddeutschland: Großer NDR Spendentag",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-11T09:15:19.054+01:00"
+   "date": "2026-12-12T00:01:00.143+01:00"
   },
   {
-   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "title": "Fahrplanwechsel der Bahn: Niedersachsen-Ticket wird teurer",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-11T09:05:38.122+01:00"
+   "date": "2026-12-11T21:36:21.927+01:00"
   },
   {
-   "title": "Tödlicher Unfall auf B493 bei Küsten: Zwei Menschen sterben",
+   "title": "Lars Klingbeil will nicht erneut für SPD-Vorsitz kandidieren",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-11T08:59:45.223+01:00"
+   "date": "2026-12-11T21:26:27.667+01:00"
   },
   {
-   "title": "Nach Strafanzeige: Ratsfrau Klebe-Politze gibt Ämter ab",
+   "title": "Wetter in Niedersachsen: Warnung vor Glätte und Frost",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-11T08:50:59.644+01:00"
+   "date": "2026-12-11T21:16:45.702+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0855
+  "eurusd": 1.082
  },
  "geschichte": [
   {
+   "year": 1976,
+   "text": "Die Regisseurin, Drehbuchautorin und Produzentin Maren Ade (Alle anderen, Toni Erdmann) kommt in Karls­ruhe zur Welt."
+  },
+  {
+   "year": 1951,
+   "text": "Mildred Bailey, aus dem Volk der Schitsu'umsh kommend eine bekannte Jazz­sängerin der 1930er-Jahre, stirbt in Poughkeepsie."
+  },
+  {
    "year": 1946,
-   "text": "Die General­versammlung der Vereinten Nationen beschließt die Gründung des Kinder­hilfs­werks UNICEF."
+   "text": "Die Resolution 13 des UN-Sicherheitsrates empfiehlt die Auf­nahme Siams, seit 1949 Thailand, als Mit­glied der Vereinten Nationen."
   },
   {
-   "year": 1926,
-   "text": "Die Blues­sängerin Big Mama Thornton, Original­inter­pretin des Rock-’n’-Roll-Klassikers Hound Dog, kommt zur Welt."
+   "year": 1911,
+   "text": "Im Rahmen eines Delhi Durbar lässt sich der britische König Georg V. zum Kaiser von Indien krönen."
   },
   {
-   "year": 1886,
-   "text": "Der Londoner Fuß­ball­verein FC Arsenal absolviert unter dem Namen „Dial Square“ sein erstes Fuß­ball­spiel."
-  },
-  {
-   "year": 1826,
-   "text": "Maria Leopoldine von Österreich, als Ehefrau Peters I. Königin von Portugal und Kaiserin von Brasilien, stirbt."
+   "year": 1901,
+   "text": "Nach eigenen Angaben gelingt Guglielmo Marconi mit dem Empfang eines Morse­zeichens erst­mals ein trans­atlantischer Funkempfang."
   }
  ]
 }
