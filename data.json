@@ -1,54 +1,54 @@
 {
  "welt": [
   {
-   "title": "Belgiens Regierung tritt zurück",
-   "topline": "Haushaltsstreit",
-   "text": "Belgiens Regierung ist am Streit über ein Sparpaket zerbrochen. König Philippe nahm den Rücktritt an.",
-   "date": "2026-12-12T16:33:55.475+01:00"
+   "title": "Staatstrauer und Spurensuche am Tag danach",
+   "topline": "Explosionen nahe Belgrad",
+   "text": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend.",
+   "date": "2026-12-13T04:12:04.259+01:00"
   },
   {
-   "title": "Tote und mehr als 1.600 Verletzte bei Explosionen in Serbien",
+   "title": "Zusammenstöße bei Protesten in Tel Aviv",
+   "topline": "Nach Amtsantritt von Eisenkot",
+   "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen Unterstützer und Gegner des neuen Premiers auf die Straße.",
+   "date": "2026-12-13T01:47:44.381+01:00"
+  },
+  {
+   "title": "Tote und mehr als 1.700 Verletzte bei Explosionen in Serbien",
    "topline": "Sprengstofffabrik nahe Belgrad",
    "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Hunderte Menschen wurden verletzt.",
-   "date": "2026-12-12T14:50:16.134+01:00"
+   "date": "2026-12-12T20:18:57.106+01:00"
   },
   {
-   "title": "Ukrainischen Landwirten droht die Pleite",
-   "topline": "Russische Schwarzmeer-Blockade",
-   "text": "Wegen der russischen Angriffe im Schwarzen Meer kann die Ukraine seit Monaten kaum noch Getreide exportieren.",
-   "date": "2026-12-12T14:05:49.086+01:00"
-  },
-  {
-   "title": "Wer ist Vox-Chef Abascal?",
-   "topline": "Spanien",
-   "text": "Der Chef der rechtsnationalen Partei Vox könnte dem konservativen Wahlsieger Feijóo die Mehrheit sichern.",
-   "date": "2026-12-12T12:16:37.034+01:00"
+   "title": "Puigdemont ist zurück - und der Kampf geht weiter",
+   "topline": "Spanischer Separatistenführer",
+   "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien.",
+   "date": "2026-12-12T19:36:06.827+01:00"
   }
  ],
  "region": [
   {
-   "title": "Lkw-Fahrer mit 3,49 Promille auf der B51 unterwegs",
+   "title": "Baumfällarbeiten: Messeschnellweg in Hannover heute gesperrt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-12T16:38:46.885+01:00"
+   "date": "2026-12-13T00:00:02.982+01:00"
   },
   {
    "title": "Wetter in Niedersachsen: Schnee, Regen und Glättegefahr",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-12T16:01:11.322+01:00"
+   "date": "2026-12-12T18:23:31.508+01:00"
   },
   {
-   "title": "Löwenbabys im Zoo Osnabrück: Nur ein Jungtier hat überlebt",
+   "title": "Nach Sachsen-Anhalt-Wahl: Demos für Demokratie in Niedersachsen",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-12T14:24:51.021+01:00"
+   "date": "2026-12-12T18:10:15.863+01:00"
   },
   {
-   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "title": "Lkw-Fahrer mit 3,49 Promille auf der B51 unterwegs",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-12T13:58:33.562+01:00"
+   "date": "2026-12-12T16:38:46.885+01:00"
   }
  ],
  "markt": {
@@ -56,24 +56,20 @@
  },
  "geschichte": [
   {
-   "year": 1976,
-   "text": "Die Regisseurin, Drehbuchautorin und Produzentin Maren Ade (Alle anderen, Toni Erdmann) kommt in Karls­ruhe zur Welt."
+   "year": 1986,
+   "text": "In Neuseeland wird mit dem Constitution Act eine Verfassungs­reform beschlossen."
   },
   {
-   "year": 1951,
-   "text": "Mildred Bailey vom Volk der Schitsu'umsh, eine bekannte Jazz­sängerin der 1930er-Jahre, stirbt in Poughkeepsie."
+   "year": 1916,
+   "text": "Im Ersten Welt­krieg kommen mehrere Tausend Soldaten durch Lawinen­abgänge in den Süd­alpen ums Leben."
   },
   {
-   "year": 1946,
-   "text": "Die Resolution 13 des UN-Sicherheitsrates empfiehlt die Auf­nahme Siams, seit 1949 Thailand, als Mit­glied der Vereinten Nationen."
+   "year": 1876,
+   "text": "Johannes Zimmer­mann, Missionar an der Gold­küste und Bibel­übersetzer in die west­afrikanische Sprache Ga, stirbt."
   },
   {
-   "year": 1911,
-   "text": "Im Rahmen eines Delhi Durbar lässt sich der britische König Georg V. zum Kaiser von Indien krönen."
-  },
-  {
-   "year": 1901,
-   "text": "Nach eigenen Angaben gelingt Guglielmo Marconi mit dem Empfang eines Morse­zeichens erst­mals ein trans­atlantischer Funkempfang."
+   "year": 1826,
+   "text": "Die Primaballerina Carolina Rosati kommt zur Welt."
   }
  ]
 }
