@@ -1,54 +1,54 @@
 {
  "welt": [
   {
-   "title": "Serbien verstärkt Vorkehrungen an Militäreinrichtungen",
-   "topline": "Nach Explosion in Rüstungsfabrik",
-   "text": "Die Zerstörung nach den Explosionen in einem Sprengstofffabrik in Serbien sind verheerend.",
-   "date": "2026-12-13T19:45:19.569+01:00"
+   "title": "Mehr als 60 Tote bei Erdbeben in China",
+   "topline": "Schwierige Rettungsarbeiten",
+   "text": "Ein Beben hat Nordwesten Chinas erschüttert. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+   "date": "2026-12-14T09:03:46.376+01:00"
   },
   {
-   "title": "Papst will sieben neue Kardinäle ernennen",
-   "topline": "Vatikan",
-   "text": "Der Papst will sieben neue Kardinäle ernennen, Kardinäle wählen einen möglichen Nachfolger des Papstes.",
-   "date": "2026-12-13T16:14:51.253+01:00"
+   "title": "Ecuador ruft wegen El Niño Notstand aus",
+   "topline": "Extremes Wetterphänomen",
+   "text": "Starkregen, Erdrutsche und etliche Tote: In Ecuador sind die Folgen von El Niño besonders dramatisch.",
+   "date": "2026-12-14T08:01:12.699+01:00"
   },
   {
-   "title": "Wo der Buchhalter zum Weihnachtself wird",
-   "topline": "\"Christmas Town USA\"",
-   "text": "In McAdenville ist Weihnachtsdeko Bürgerpflicht. Hunderttausende kommen jedes Jahr für die Lichter.",
-   "date": "2026-12-13T15:50:43.654+01:00"
+   "title": "UN fordern Ausweitung der Gaza-Winterhilfe",
+   "topline": "Katastrophale Lage",
+   "text": "Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
+   "date": "2026-12-14T07:34:58.335+01:00"
   },
   {
-   "title": "Kommission soll 7. Oktober untersuchen",
-   "topline": "Israels neue Regierung",
-   "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen.",
-   "date": "2026-12-13T14:43:08.814+01:00"
+   "title": "Australien gedenkt Opfern des Anschlags am Bondi Beach",
+   "topline": "Vor einem Jahr",
+   "text": "Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach.",
+   "date": "2026-12-14T07:15:41.940+01:00"
   }
  ],
  "region": [
   {
-   "title": "Wetter in Niedersachsen: Viel Regen und nachts wieder Glättegefahr",
+   "title": "2,5 Millionen Euro: Großwärmepumpe in Oldenburg am Netz",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-13T19:59:52.887+01:00"
+   "date": "2026-12-14T10:49:54.619+01:00"
   },
   {
-   "title": "Baumfällarbeiten: Messeschnellweg in Hannover gesperrt",
+   "title": "Nach 40 Jahren: Kirchlinteln ist zurück im Bahnfahrplan",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-13T18:27:58.693+01:00"
+   "date": "2026-12-14T10:46:36.288+01:00"
   },
   {
-   "title": "Neuenhaus: Sabotage vor Eröffnung von reaktivierter Bahnstrecke",
+   "title": "Urteil erwartet: Landkreis Helmstedt fordert mehr Geld vom Land",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-13T17:07:17.031+01:00"
+   "date": "2026-12-14T09:57:49.432+01:00"
   },
   {
-   "title": "Garbsen: 14-jährige auf Spielplatz bewusstlos geschlagen",
+   "title": "Mauerwerk bröckelt: Bund gibt Geld für den Erhalt historischer Burgen",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-13T16:57:46.158+01:00"
+   "date": "2026-12-14T09:47:48.771+01:00"
   }
  ],
  "markt": {
@@ -56,20 +56,24 @@
  },
  "geschichte": [
   {
-   "year": 1986,
-   "text": "In Neuseeland wird mit dem Constitution Act eine Verfassungs­reform beschlossen."
+   "year": 2025,
+   "text": "Michele und Rob Reiner werden in ihrem Haus in Los Angeles tot aufgefunden."
   },
   {
-   "year": 1916,
-   "text": "Im Ersten Welt­krieg kommen mehrere Tausend Soldaten durch Lawinen­abgänge in den Süd­alpen ums Leben."
+   "year": 1976,
+   "text": "Der 25-jährige Richard Oetker, Sohn des Unter­nehmers Rudolf-August Oetker, wird entführt."
   },
   {
-   "year": 1876,
-   "text": "Johannes Zimmer­mann, Missionar an der Gold­küste und Bibel­übersetzer in die west­afrikanische Sprache Ga, stirbt."
+   "year": 1976,
+   "text": "In London eröffnet The Roxy Club, ein Treff­punkt der Punk­szene."
   },
   {
-   "year": 1826,
-   "text": "Die Primaballerina Carolina Rosati kommt zur Welt."
+   "year": 1926,
+   "text": "Im thüringischen Suhl kommt der Volks­musiker Herbert Roth (Rennsteig­lied) zur Welt."
+  },
+  {
+   "year": 1751,
+   "text": "Erzherzogin Maria Theresia von Österreich gründet die bis heute bestehende Militär­akademie mit Sitz in der Burg in Wiener Neu­stadt."
   }
  ]
 }
