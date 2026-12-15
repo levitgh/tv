@@ -1,79 +1,58 @@
 {
  "welt": [
   {
-   "title": "Mehr als 60 Tote bei Erdbeben in China",
-   "topline": "Schwierige Rettungsarbeiten",
-   "text": "Ein Beben hat Nordwesten Chinas erschüttert. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-   "date": "2026-12-14T09:03:46.376+01:00"
+   "title": "Europas Wälder brauchen Milliarden neue Setzlinge",
+   "topline": "Klimaanpassung",
+   "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels.",
+   "date": "2026-12-15T07:43:09.209+01:00"
   },
   {
-   "title": "Ecuador ruft wegen El Niño Notstand aus",
-   "topline": "Extremes Wetterphänomen",
-   "text": "Starkregen, Erdrutsche und etliche Tote: In Ecuador sind die Folgen von El Niño besonders dramatisch.",
-   "date": "2026-12-14T08:01:12.699+01:00"
+   "title": "\"Wie viele Soldaten wollen Sie noch opfern?\"",
+   "topline": "Merz attackiert Lawrow",
+   "text": "Auf dem G20-Gipfel in den USA hat es deutliche Kritik an Russlands Präsident Putin wegen des Ukraine-Kriegs gegeben.",
+   "date": "2026-12-15T07:02:52.960+01:00"
   },
   {
-   "title": "UN fordern Ausweitung der Gaza-Winterhilfe",
-   "topline": "Katastrophale Lage",
-   "text": "Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
-   "date": "2026-12-14T07:34:58.335+01:00"
+   "title": "Weitere politische Gefangene in Venezuela begnadigt",
+   "topline": "Dekret von Übergangspräsidentin",
+   "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene.",
+   "date": "2026-12-15T05:05:18.711+01:00"
   },
   {
-   "title": "Australien gedenkt Opfern des Anschlags am Bondi Beach",
-   "topline": "Vor einem Jahr",
-   "text": "Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach.",
-   "date": "2026-12-14T07:15:41.940+01:00"
+   "title": "Mehr Zeit für den Abschied vom Verbrenner?",
+   "topline": "EU-Parlament stimmt ab",
+   "text": "Das EU-Parlament entscheidet heute über seine Position bei der Abkehr vom Verbrenner-Aus.",
+   "date": "2026-12-15T03:42:52.608+01:00"
   }
  ],
  "region": [
   {
-   "title": "2,5 Millionen Euro: Großwärmepumpe in Oldenburg am Netz",
+   "title": "Hildesheim: Kein \"FCK AFD\"-Pulli in Ratssitzung erlaubt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-14T10:49:54.619+01:00"
+   "date": "2026-12-15T08:10:22.813+01:00"
   },
   {
-   "title": "Nach 40 Jahren: Kirchlinteln ist zurück im Bahnfahrplan",
+   "title": "Fußgänger wird an Tankstelle überrollt und stirbt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-14T10:46:36.288+01:00"
+   "date": "2026-12-15T07:54:56.999+01:00"
   },
   {
-   "title": "Urteil erwartet: Landkreis Helmstedt fordert mehr Geld vom Land",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-14T09:57:49.432+01:00"
+   "date": "2026-12-15T07:23:07.109+01:00"
   },
   {
-   "title": "Mauerwerk bröckelt: Bund gibt Geld für den Erhalt historischer Burgen",
+   "title": "Doppelhaushalt ist heute Thema im Niedersächsischen Landtag",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-14T09:47:48.771+01:00"
+   "date": "2026-12-15T07:05:25.227+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.082
+  "eurusd": 1.0754
  },
- "geschichte": [
-  {
-   "year": 2025,
-   "text": "Michele und Rob Reiner werden in ihrem Haus in Los Angeles tot aufgefunden."
-  },
-  {
-   "year": 1976,
-   "text": "Der 25-jährige Richard Oetker, Sohn des Unter­nehmers Rudolf-August Oetker, wird entführt."
-  },
-  {
-   "year": 1976,
-   "text": "In London eröffnet The Roxy Club, ein Treff­punkt der Punk­szene."
-  },
-  {
-   "year": 1926,
-   "text": "Im thüringischen Suhl kommt der Volks­musiker Herbert Roth (Rennsteig­lied) zur Welt."
-  },
-  {
-   "year": 1751,
-   "text": "Erzherzogin Maria Theresia von Österreich gründet die bis heute bestehende Militär­akademie mit Sitz in der Burg in Wiener Neu­stadt."
-  }
- ]
+ "geschichte": []
 }
