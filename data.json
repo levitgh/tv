@@ -1,58 +1,63 @@
 {
  "welt": [
   {
-   "title": "Europas Wälder brauchen Milliarden neue Setzlinge",
-   "topline": "Klimaanpassung",
-   "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels.",
-   "date": "2026-12-15T07:43:09.209+01:00"
+   "title": "Kuba will mehr als 700 Gefangene begnadigen",
+   "topline": "Vermittlung durch den Vatikan",
+   "text": "Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen.",
+   "date": "2026-12-16T03:50:42.607+01:00"
   },
   {
-   "title": "\"Wie viele Soldaten wollen Sie noch opfern?\"",
-   "topline": "Merz attackiert Lawrow",
-   "text": "Auf dem G20-Gipfel in den USA hat es deutliche Kritik an Russlands Präsident Putin wegen des Ukraine-Kriegs gegeben.",
-   "date": "2026-12-15T07:02:52.960+01:00"
+   "title": "Selenskyj bietet Rücktritt an für Kriegsende",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Der ukrainische Präsident würde sein Amt aufgeben, falls Russland seinen blutigen Angriffskrieg beendet.",
+   "date": "2026-12-16T02:32:05.386+01:00"
   },
   {
-   "title": "Weitere politische Gefangene in Venezuela begnadigt",
-   "topline": "Dekret von Übergangspräsidentin",
-   "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene.",
-   "date": "2026-12-15T05:05:18.711+01:00"
+   "title": "Angriffe auf Kiew mit mehreren Toten",
+   "topline": "Raketenbeschuss durch Russland",
+   "text": "Bei russischen Raketenangriffen auf die ukrainische Hauptstadt wurden mindestens sieben Menschen getötet.",
+   "date": "2026-12-16T01:26:08.099+01:00"
   },
   {
-   "title": "Mehr Zeit für den Abschied vom Verbrenner?",
-   "topline": "EU-Parlament stimmt ab",
-   "text": "Das EU-Parlament entscheidet heute über seine Position bei der Abkehr vom Verbrenner-Aus.",
-   "date": "2026-12-15T03:42:52.608+01:00"
+   "title": "KI und Energie dominieren G20-Abschluss",
+   "topline": "Zweiter Tag beim Gipfel in Miami",
+   "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI waren die Themen beim G20-Abschluss.",
+   "date": "2026-12-15T22:41:20.723+01:00"
   }
  ],
  "region": [
   {
-   "title": "Hildesheim: Kein \"FCK AFD\"-Pulli in Ratssitzung erlaubt",
+   "title": "Landtag: Streit ums Geld für die kommenden zwei Jahre geht weiter",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-15T08:10:22.813+01:00"
+   "date": "2026-12-16T00:01:00.009+01:00"
   },
   {
-   "title": "Fußgänger wird an Tankstelle überrollt und stirbt",
+   "title": "Rätselhafter Tod: Fußgänger stirbt auf Tankstelleneinfahrt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-15T07:54:56.999+01:00"
+   "date": "2026-12-15T21:49:44.098+01:00"
   },
   {
-   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "title": "Sparpläne bei VW: Zweite Verhandlungsrunde endet ohne Ergebnis",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-15T07:23:07.109+01:00"
+   "date": "2026-12-15T21:36:48.295+01:00"
   },
   {
-   "title": "Doppelhaushalt ist heute Thema im Niedersächsischen Landtag",
+   "title": "Sozialarbeiter, Lehrkräfte, Mittagessen: Landtag berät über Haushalt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-15T07:05:25.227+01:00"
+   "date": "2026-12-15T21:16:20.534+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0754
+  "eurusd": 1.0733
  },
- "geschichte": []
+ "geschichte": [
+  {
+   "year": 1951,
+   "text": "In Helsinki stirbt der finnische Kom­ponist und Pianist Selim Palmgren (Bild), als dessen Haupt­werk fünf Klavier­konzerte gelten."
+  }
+ ]
 }
