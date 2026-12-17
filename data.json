@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "US-Handelsminister Lutnick streitet Vorwürfe ab",
+   "topline": "Nvidia-Skandal vor US-Kongress",
+   "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu.",
+   "date": "2026-12-17T22:27:17.793+01:00"
+  },
+  {
    "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
    "topline": "Rückschlag für den Präsidenten",
    "text": "Damit kann ein Gesetz zur weiteren Aufarbeitung des Epstein-Skandals in Kraft treten.",
@@ -17,38 +23,32 @@
    "topline": "Schmuggelfall in Südafrika",
    "text": "Fünf jahrhundertealte Baobabs sollten von Südafrika nach Georgien geschmuggelt werden - der Zoll verhinderte den Coup.",
    "date": "2026-12-17T16:08:29.706+01:00"
-  },
-  {
-   "title": "Burnham will britisches House of Lords abschaffen",
-   "topline": "Premier kündigt Zehnjahresplan an",
-   "text": "Im sogenannten House of Lords sitzen von der Regierung vorgeschlagene Mitglieder auf Lebenszeit.",
-   "date": "2026-12-17T15:42:50.195+01:00"
   }
  ],
  "region": [
   {
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-18T00:28:18.729+01:00"
+  },
+  {
+   "title": "Nach Landesgartenschau-Pleite: Stadt Bad Gandersheim will klagen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-17T21:50:47.449+01:00"
+  },
+  {
+   "title": "Weiße Weihnachten in Niedersachsen? So stehen die Chancen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-17T21:41:05.464+01:00"
+  },
+  {
    "title": "Kein Blumenladen mehr um die Ecke? Immer mehr Floristen schließen",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-17T14:53:59.372+01:00"
-  },
-  {
-   "title": "\"Herr Töpfer\": NDR Robbenbaby bekommt einen Namen",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-17T20:52:09.173+01:00"
-  },
-  {
-   "title": "\"2027 wird uns viel abverlangen\": VW zieht Sparziele vor",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-17T20:49:48.454+01:00"
-  },
-  {
-   "title": "Landtag beschließt Doppelhaushalt für 2027 und 2028",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-17T20:48:46.609+01:00"
+   "date": "2026-12-17T21:13:58.327+01:00"
   }
  ],
  "markt": {
@@ -56,16 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1886,
-   "text": "In Zürich stirbt die Aquarel­listin und Zeichnerin Clementine Stockar-Escher."
+   "year": 1876,
+   "text": "Die deutsche Dichterin Luise Hensel (Nachtgebet Müde bin ich, geh zur Ruh) stirbt."
   },
   {
-   "year": 1846,
-   "text": "William Maynard Gomm, Gouverneur von Mauritius, ordnet die Ausgabe einer roten Ein-Penny-Marke und einer blauen Zwei-Pence-Marke an."
+   "year": 1856,
+   "text": "Der britische Physiker Joseph John Thomson, der bei der Unter­suchung der Kathoden­stahlung das Elektron entdecken wird, kommt zur Welt."
   },
   {
-   "year": 1806,
-   "text": "Der Landschafts- und Marine­maler Adolph Friedrich Vollmer kommt in Hamburg zur Welt."
+   "year": 1271,
+   "text": "Kublai Khan (Bild), Khagan des Mongolischen Reichs, gründet in dem von ihm be­herrschten Teil Chinas die Yuan-Dynastie."
   }
  ]
 }
