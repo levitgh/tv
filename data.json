@@ -1,28 +1,28 @@
 {
  "welt": [
   {
+   "title": "Guterres zum Schluss mit Kritik an USA und Russland",
+   "topline": "UN-Generalsekretär",
+   "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. In zwei Wochen endet seine reguläre Amtszeit.",
+   "date": "2026-12-17T01:40:22.376+01:00"
+  },
+  {
+   "title": "Sicherheitsrat uneinig über Guterres-Nachfolge",
+   "topline": "UN-Generalsekretär",
+   "text": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert.",
+   "date": "2026-12-17T01:12:23.237+01:00"
+  },
+  {
    "title": "UN-Soldaten bei israelischem Beschuss getötet",
    "topline": "Im Süden von Syrien",
    "text": "Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
-   "date": "2026-12-16T20:32:00.412+01:00"
+   "date": "2026-12-17T00:08:28.159+01:00"
   },
   {
    "title": "Putins Dauerthema - und Selenskyjs Konter",
    "topline": "Neuwahlen in der Ukraine?",
    "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin.",
    "date": "2026-12-16T19:37:22.030+01:00"
-  },
-  {
-   "title": "Empörung über RN-Einladung zu Gedenkfeier",
-   "topline": "Nach Tod von Holocaust-Überlebender",
-   "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka mit einer Gedenkfeier und auch Vertreter des RN sind eingeladen.",
-   "date": "2026-12-16T18:43:45.195+01:00"
-  },
-  {
-   "title": "Ukraine und Russland tauschen weitere Gefangene aus",
-   "topline": "An der Grenze zu Belarus",
-   "text": "Erneut sind zwischen Russland und der Ukraine jeweils 502 Kriegsgefangene übergeben worden.",
-   "date": "2026-12-16T14:57:27.266+01:00"
   }
  ],
  "region": [
@@ -56,8 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1951,
-   "text": "In Helsinki stirbt der finnische Kom­ponist und Pianist Selim Palmgren (Bild), als dessen Haupt­werk fünf Klavier­konzerte gelten."
+   "year": 1886,
+   "text": "In Zürich stirbt die Aquarel­listin und Zeichnerin Clementine Stockar-Escher."
+  },
+  {
+   "year": 1846,
+   "text": "William Maynard Gomm, Gouverneur von Mauritius, ordnet die Ausgabe einer roten Ein-Penny-Marke und einer blauen Zwei-Pence-Marke an."
+  },
+  {
+   "year": 1806,
+   "text": "Der Landschafts- und Marine­maler Adolph Friedrich Vollmer kommt in Hamburg zur Welt."
   }
  ]
 }
