@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Mindestens 15 Tote nach Bootsunglück bei Lampedusa",
+   "topline": "Gefährliche Fluchtroute",
+   "text": "Die Route über das Mittelmeer nach Europa gilt immer noch als die tödlichste. Nun starben erneut Menschen.",
+   "date": "2026-12-18T15:05:49.658+01:00"
+  },
+  {
+   "title": "Rechtes Bündnis mobilisiert weiter gegen Eisenkot",
+   "topline": "Machtwechsel in Israel",
+   "text": "Bei Protesten gegen Israels neue Regierung griffen Randalierer Araber an. Nun ist eine Großdemo geplant.",
+   "date": "2026-12-18T14:45:53.255+01:00"
+  },
+  {
    "title": "Welche Folgen hat die Niederlage im Kongress für Trump?",
    "topline": "Streit um Epstein-Akten",
    "text": "Die Aufklärung des Epstein-Skandals geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern",
@@ -11,44 +23,32 @@
    "topline": "Russlands Prestigeobjekt",
    "text": "Laut Besatzungsbehörden ist der Verkehr über die Brücke gestoppt. Kiew hatte sie im November attackiert.",
    "date": "2026-12-18T10:14:17.762+01:00"
-  },
-  {
-   "title": "Erdrutsch reißt mehrere Häuser mit sich",
-   "topline": "Tote und Verletzte in Peru",
-   "text": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben.",
-   "date": "2026-12-18T08:53:06.586+01:00"
-  },
-  {
-   "title": "Trump mit Epstein-Veto krachend gescheitert",
-   "topline": "US-Präsident unter Druck",
-   "text": "Trumps Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Der Druck steigt.",
-   "date": "2026-12-18T05:00:39.561+01:00"
   }
  ],
  "region": [
   {
-   "title": "Toter auf der Tankstelleneinfahrt: Verdächtiger schweigt",
+   "title": "Göttingen: Stadt beseitigt Müll an der Groner Landstraße",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-18T10:52:33.378+01:00"
+   "date": "2026-12-18T16:46:39.449+01:00"
   },
   {
-   "title": "Lkw fährt auf Unfallstelle auf: A1 Richtung Osnabrück voll gesperrt",
+   "title": "Akute Hangrutsch-Gefahr: B498 bei Altenau voll gesperrt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-18T10:46:06.047+01:00"
+   "date": "2026-12-18T16:42:48.329+01:00"
   },
   {
-   "title": "Vogelgrippe in Rinteln ausgebrochen: Schutzzone eingerichtet",
+   "title": "Schwer verletzt: Auto und Bus erfassen 13-Jährigen in Osnabrück",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-18T10:36:39.631+01:00"
+   "date": "2026-12-18T16:34:49.028+01:00"
   },
   {
-   "title": "Stade: Haftstrafen nach Erpressung und Gewalt gegen Frau",
+   "title": "Mögliches Tötungsdelikt? Mann tot in Wohnung in Hannover gefunden",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-18T10:33:45.060+01:00"
+   "date": "2026-12-18T16:33:39.342+01:00"
   }
  ],
  "markt": {
