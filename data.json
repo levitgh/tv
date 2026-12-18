@@ -27,6 +27,12 @@
  ],
  "region": [
   {
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T00:20:11.206+01:00"
+  },
+  {
    "title": "Weihnachtssingen in Niedersachsen: Hier finden Veranstaltungen statt",
    "topline": "Niedersachsen",
    "text": "",
@@ -43,29 +49,19 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-18T21:00:17.119+01:00"
-  },
-  {
-   "title": "Falsche Abschlusszeugnisse: Jetzt auch Fachschulen betroffen",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-18T20:58:18.250+01:00"
   }
  ],
  "markt": {
-  "eurusd": 1.0711
+  "eurusd": 1.0704
  },
  "geschichte": [
   {
-   "year": 1876,
-   "text": "Die deutsche Dichterin Luise Hensel (Nachtgebet Müde bin ich, geh zur Ruh) stirbt."
+   "year": 1981,
+   "text": "In Berlin wird die Synchrotronstrahlung-Forschungs­einrichtung BESSY I in Betrieb genommen."
   },
   {
-   "year": 1856,
-   "text": "Der britische Physiker Joseph John Thomson, der bei der Unter­suchung der Kathoden­strahlung das Elektron entdecken wird, kommt zur Welt."
-  },
-  {
-   "year": 1271,
-   "text": "Kublai Khan (Bild), Khagan des Mongolischen Reichs, gründet in dem von ihm be­herrschten Teil Chinas die Yuan-Dynastie."
+   "year": 1666,
+   "text": "In Den Haag kommt Anna Ruysch zur Welt, die als Stillleben­malerin im Goldenen Zeit­alter der Nieder­lande bekannt wird."
   }
  ]
 }
