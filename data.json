@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "Viel Polizei - bislang wenige Demonstranten",
+   "topline": "Neue Proteste in Frankreich",
+   "text": "In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz.",
+   "date": "2026-12-19T16:53:12.676+01:00"
+  },
+  {
    "title": "Oklahoma verklagt US-Regierung wegen Epstein-Akten",
    "topline": "Streit über Veröffentlichung",
    "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung.",
@@ -17,38 +23,32 @@
    "topline": "Schwarzes Meer",
    "text": "Erneut wurden Schiffe im Schwarzen Meer mit Drohnen attackiert. Rumänien macht Russland dafür verantwortlich.",
    "date": "2026-12-19T13:25:03.145+01:00"
-  },
-  {
-   "title": "KI-Biowaffen auf Bestellung?",
-   "topline": "Warnung aus Ghana",
-   "text": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana.",
-   "date": "2026-12-19T13:09:38.987+01:00"
   }
  ],
  "region": [
   {
-   "title": "Geplanter Anschlag auf Weihnachtsmarkt? Gefährder festgenommen",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-19T15:05:25.606+01:00"
-  },
-  {
-   "title": "Fregatte \"Baden-Württemberg\" kehrt nach Wilhelmshaven zurück",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-19T14:55:03.259+01:00"
-  },
-  {
-   "title": "Holzminden auf dem letzten Platz: Was läuft schief in der Bildung?",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-19T13:46:51.499+01:00"
-  },
-  {
    "title": "ICE-Unfall: Einschränkungen im Fernverkehr von Hannover nach Berlin",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-19T12:53:02.317+01:00"
+   "date": "2026-12-19T18:42:08.022+01:00"
+  },
+  {
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T17:33:50.912+01:00"
+  },
+  {
+   "title": "Geplanter Anschlag auf Weihnachtsmarkt? Gefährder festgenommen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T16:38:42.353+01:00"
+  },
+  {
+   "title": "Vogelgrippe in Niedersachsen: Stallpflicht in zwei Landkreisen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T16:32:33.423+01:00"
   }
  ],
  "markt": {
