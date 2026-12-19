@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+   "topline": "Schwarzes Meer",
+   "text": "Erneut wurden Schiffe im Schwarzen Meer mit Drohnen attackiert. Rumänien macht Russland dafür verantwortlich.",
+   "date": "2026-12-19T09:27:03.491+01:00"
+  },
+  {
+   "title": "\"Einfach und wirkungsvoll\" - was die Demokraten planen",
+   "topline": "Arbeitsprogramm für US-Kongress",
+   "text": "Wenn sie im Kongress die Macht übernehmen, wollen die Demokraten schnell populäre Gesetz auf den Weg bringen.",
+   "date": "2026-12-19T09:21:55.831+01:00"
+  },
+  {
    "title": "Mehr als 35 Jahre Haft für Luigi Mangione",
    "topline": "Mord an US-Krankenversicherungschef",
    "text": "Rund zwei Jahre nach den tödlichen Schüssen hat das Bundesgericht in New York sein Urteil gesprochen.",
@@ -11,44 +23,32 @@
    "topline": "Estland stellt Schutzanlagen fertig",
    "text": "Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt.",
    "date": "2026-12-18T18:14:48.317+01:00"
-  },
-  {
-   "title": "Mindestens 16 Tote nach Bootsunglück bei Lampedusa",
-   "topline": "Gefährliche Fluchtroute",
-   "text": "Die Route über das Mittelmeer nach Europa gilt immer noch als die tödlichste. Nun starben erneut Menschen.",
-   "date": "2026-12-18T17:36:19.511+01:00"
-  },
-  {
-   "title": "Rechtes Bündnis mobilisiert weiter gegen Eisenkot",
-   "topline": "Machtwechsel in Israel",
-   "text": "Bei Protesten gegen Israels neue Regierung griffen Randalierer Araber an. Nun ist eine Großdemo geplant.",
-   "date": "2026-12-18T14:45:53.255+01:00"
   }
  ],
  "region": [
+  {
+   "title": "Polizei findet schwer verletzte 85-Jährige im Grünstreifen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T08:54:18.944+01:00"
+  },
+  {
+   "title": "Alfeld: Weniger Leerstand, mehr Begegnungen in der Kleinstadt",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T08:49:36.987+01:00"
+  },
+  {
+   "title": "Fregatte \"Baden-Württemberg\" kehrt heute nach Wilhelmshaven zurück",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-19T08:17:15.709+01:00"
+  },
   {
    "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-19T00:20:11.206+01:00"
-  },
-  {
-   "title": "Weihnachtssingen in Niedersachsen: Hier finden Veranstaltungen statt",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-18T21:06:13.043+01:00"
-  },
-  {
-   "title": "Alkohol-Verkaufsverbot nach 22 Uhr? Niedersachsen ist uneins",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-18T21:05:25.342+01:00"
-  },
-  {
-   "title": "Hude: Rund 65.000 Euro Spendengelder für Familie nach Hausbrand",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-18T21:00:17.119+01:00"
   }
  ],
  "markt": {
