@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "US-Geheimdienste verdächtigen laut Medienbericht Russland",
+   "topline": "Nach Explosionen in Serbien",
+   "text": "Das berichtet die New York Times unter Berufung auf anonyme Quellen.",
+   "date": "2026-12-20T02:08:18.383+01:00"
+  },
+  {
    "title": "Hunderte Festnahmen bei Protesten in Frankreich",
    "topline": "Massives Polizeiaufgebot",
    "text": "In Frankreich haben erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert.",
@@ -17,12 +23,6 @@
    "topline": "Streit über Veröffentlichung",
    "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung.",
    "date": "2026-12-19T15:36:27.929+01:00"
-  },
-  {
-   "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-   "topline": "Westjordanland",
-   "text": "In den Palästinensischen Gebieten werden viele Geschäfte mit dem israelischen Schekel gemacht - noch.",
-   "date": "2026-12-19T15:31:49.718+01:00"
   }
  ],
  "region": [
@@ -56,12 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1981,
-   "text": "In Berlin wird die Synchrotronstrahlung-Forschungs­einrichtung BESSY I in Betrieb genommen."
+   "year": 1996,
+   "text": "Der Astronom, Astrophysiker und Exobiologe Carl Sagan, bekannt unter anderem als Autor (Cosmos, Contact), stirbt."
   },
   {
-   "year": 1666,
-   "text": "In Den Haag kommt Anna Ruysch zur Welt, die als Stillleben­malerin im Goldenen Zeit­alter der Nieder­lande bekannt wird."
+   "year": 1951,
+   "text": "Mit dem Forschungsreaktor EBR-1 in den Ver­einigten Staaten gelingt erstmals die nukleare Stromerzeugung."
+  },
+  {
+   "year": 1256,
+   "text": "Mit der Einnahme der Festung Alamut durch die Mon­golen unter Khan Hülegü endet die Herr­schaft der Assassinen über Teile Persiens."
   }
  ]
 }
