@@ -1,8 +1,14 @@
 {
  "welt": [
   {
-   "title": "US-Geheimdienste verdächtigen laut Medienbericht Russland",
-   "topline": "Nach Explosionen in Serbien",
+   "title": "Proteste gegen Regierung von Eisenkot in Tel Aviv",
+   "topline": "Israel",
+   "text": "Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+   "date": "2026-12-20T03:36:21.143+01:00"
+  },
+  {
+   "title": "Verdacht fällt auf Russland nach Explosionen in Serbien",
+   "topline": "Bericht der New York Times",
    "text": "Das berichtet die New York Times unter Berufung auf anonyme Quellen.",
    "date": "2026-12-20T02:08:18.383+01:00"
   },
@@ -17,12 +23,6 @@
    "topline": "Neue Proteste in Frankreich",
    "text": "In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz.",
    "date": "2026-12-19T16:53:12.676+01:00"
-  },
-  {
-   "title": "Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-   "topline": "Streit über Veröffentlichung",
-   "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung.",
-   "date": "2026-12-19T15:36:27.929+01:00"
   }
  ],
  "region": [
@@ -30,7 +30,7 @@
    "title": "ICE-Unfall: Einschränkungen im Fernverkehr von Hannover nach Berlin",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-19T18:42:08.022+01:00"
+   "date": "2026-12-20T06:43:26.659+01:00"
   },
   {
    "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
