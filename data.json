@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Serbische Ermittler schweigen zur Rolle Russlands",
+   "topline": "Explosion von Sprengstofffabrik",
+   "text": "US-Geheimdienste machen angeblich Russland für die Explosionen in Baric verantwortlich. In Serbien sind die Reaktionen verhalten.",
+   "date": "2026-12-20T18:01:32.792+01:00"
+  },
+  {
+   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "topline": "Drohnen- und Raketenbeschuss",
+   "text": "200 Drohnen und Raketen sollen nach russischen Angaben abgeschossen worden sein.",
+   "date": "2026-12-20T15:06:43.094+01:00"
+  },
+  {
    "title": "Die Schule der Weihnachtsmänner",
    "topline": "USA",
    "text": "An einer Schule in den USA kann man seit 90 Jahren lernen, wie man richtig einen Weihnachtsmann spielt.",
@@ -11,44 +23,32 @@
    "topline": "Nach Ausschreitungen in Israel",
    "text": "Experten warnen nach erneuten schweren Ausschreitungen in Israel vor einer Gefahr für die Stabilität des Landes.",
    "date": "2026-12-20T12:20:24.883+01:00"
-  },
-  {
-   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "topline": "Drohnen- und Raketenbeschuss",
-   "text": "200 Drohnen und Raketen sollen nach russischen Angaben abgeschossen worden sein.",
-   "date": "2026-12-20T10:43:35.809+01:00"
-  },
-  {
-   "title": "US-Militär tötet erneut Bootsinsassen in der Karibik",
-   "topline": "Angriff auf angebliches Drogenboot",
-   "text": "Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
-   "date": "2026-12-20T10:35:21.000+01:00"
   }
  ],
  "region": [
   {
-   "title": "Schwaches Weihnachtsgeschäft: Handel hofft auf die nächsten Tage",
+   "title": "92-Jährige schlägt Einbrecher mit Gehstock in die Flucht",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-20T13:47:15.965+01:00"
+   "date": "2026-12-20T17:38:50.009+01:00"
   },
   {
-   "title": "Grippe in Niedersachsen: Mehr Ansteckungen über Weihnachten erwartet",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-20T13:00:23.568+01:00"
+   "date": "2026-12-20T17:06:07.401+01:00"
   },
   {
-   "title": "Weihnachtspost: \"Kinder sind ehrlich gegenüber dem Weihnachtsmann\"",
+   "title": "Geflügelpest: Weiterer Landkreis verhängt Stallpflicht",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-20T12:33:08.256+01:00"
+   "date": "2026-12-20T16:04:00.491+01:00"
   },
   {
-   "title": "Weihnachtssingen in Niedersachsen: Hier finden Veranstaltungen statt",
+   "title": "Fahrer würgt mehrmals ab: Mann stoppt Auto und entdeckt Kind am Steuer",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-20T10:47:51.436+01:00"
+   "date": "2026-12-20T16:02:33.239+01:00"
   }
  ],
  "markt": {
