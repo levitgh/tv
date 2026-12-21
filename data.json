@@ -56,16 +56,20 @@
  },
  "geschichte": [
   {
-   "year": 1996,
-   "text": "Der Astronom, Astrophysiker und Exobiologe Carl Sagan, bekannt unter anderem als Autor (Cosmos, Contact), stirbt."
+   "year": 1976,
+   "text": "Die UN-Generalversammlung erklärt das Jahr 1979 zum Inter­nationalen Jahr des Kindes."
   },
   {
-   "year": 1951,
-   "text": "Mit dem Forschungsreaktor EBR-1 in den Ver­einigten Staaten gelingt erstmals die nukleare Stromerzeugung."
+   "year": 1926,
+   "text": "Der Cembalo­bauer Martin Skowroneck wird geboren."
   },
   {
-   "year": 1256,
-   "text": "Mit der Einnahme der Festung Alamut durch die Mon­golen unter Khan Hülegü endet die Herr­schaft der Assassinen über Teile Persiens."
+   "year": 1901,
+   "text": "Die von Robert Falcon Scott geleitete Discovery-Expedition in die Antarktis sticht vom neu­see­län­dischen Hafen Lyttelton aus in See."
+  },
+  {
+   "year": 1851,
+   "text": "Paul Séjourné, Konstrukteur zahl­reicher Stein­bogenbrücken wie der Adolphe-Brücke in Luxem­burg, kommt zur Welt."
   }
  ]
 }
