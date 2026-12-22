@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "US-Kongress verschärft Chip-Exportkontrollen",
+   "topline": "EU und China protestieren",
+   "text": "Die strengeren Kontrollen treffen auch europäische Firmen.",
+   "date": "2026-12-22T02:36:04.598+01:00"
+  },
+  {
+   "title": "Russlands Wirtschaftsminister bietet Katastrophenhilfe an",
+   "topline": "Nach Explosion in Serbien",
+   "text": "Der russische Wirtschaftsminister ist überraschend in Serbien aufgetaucht, um Katastrophenhilfe anzubieten.",
+   "date": "2026-12-22T02:22:36.366+01:00"
+  },
+  {
    "title": "Pollard als Interims-Generalsekretärin der UN nominiert",
    "topline": "Suche nach Guterres-Nachfolge",
    "text": "Catherine Pollard soll das Amt der UN-Generalsekretärin ab Januar kommissarisch übernehmen.",
@@ -11,18 +23,6 @@
    "topline": "Nach Explosion in Sprengstofffabrik",
    "text": "Nach der Explosion in einer Sprengstofffabrik verhält sich die serbische Regierung auffallend ruhig.",
    "date": "2026-12-21T21:51:23.644+01:00"
-  },
-  {
-   "title": "Ein Fest zwischen Trauer und Würde",
-   "topline": "Weihnachten in Gaza",
-   "text": "Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung.",
-   "date": "2026-12-21T20:20:02.379+01:00"
-  },
-  {
-   "title": "Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-   "topline": "Festliche Stimmung",
-   "text": "Weihnachtlich anmutende Märkte gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen.",
-   "date": "2026-12-21T17:35:32.922+01:00"
   }
  ],
  "region": [
@@ -56,20 +56,12 @@
  },
  "geschichte": [
   {
-   "year": 1976,
-   "text": "Die UN-Generalversammlung erklärt das Jahr 1979 zum Inter­nationalen Jahr des Kindes."
+   "year": 2001,
+   "text": "Nach der Bonner Verein­barung wird Hamid Karzai in Kabul zum Chef der afghanischen Über­gangs­regierung ernannt."
   },
   {
-   "year": 1926,
-   "text": "Der Cembalo­bauer Martin Skowroneck wird geboren."
-  },
-  {
-   "year": 1901,
-   "text": "Die von Robert Falcon Scott geleitete Discovery-Expedition in die Antarktis sticht vom neu­see­län­dischen Hafen Lyttelton aus in See."
-  },
-  {
-   "year": 1851,
-   "text": "Paul Séjourné, Konstrukteur zahl­reicher Stein­bogenbrücken wie der Adolphe-Brücke in Luxem­burg, kommt zur Welt."
+   "year": 1711,
+   "text": "Karl VI. wird in Frankfurt zum römisch-deutschen Kaiser gekrönt."
   }
  ]
 }
