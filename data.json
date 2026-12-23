@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Trump und Eisenkot wollen Iran-Krieg erstmal ruhen lassen",
+   "topline": "Israels neuer Premier in den USA",
+   "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen.",
+   "date": "2026-12-23T02:22:53.630+01:00"
+  },
+  {
+   "title": "Kiew von ballistischen Raketen getroffen",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen.",
+   "date": "2026-12-23T01:44:05.031+01:00"
+  },
+  {
    "title": "Rotes-Kreuz-Zentrale vor Verkauf an Trump-Stiftung?",
    "topline": "Gebäude beim Weißen Haus",
    "text": "Der US-Kongress hatte das Grundstück nahe dem Weißen Haus 1913 zur \"dauerhaften Zentrale\" des Roten Kreuzes erklärt.",
@@ -11,21 +23,21 @@
    "topline": "\"El Gordo\" in Spanien",
    "text": "Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dieses Jahr nach Aranda de Duero.",
    "date": "2026-12-22T14:29:00.379+01:00"
-  },
-  {
-   "title": "Hunderte Jahre Haft für İmamoğlu gefordert",
-   "topline": "Ehemaliger Istanbuler Bürgermeister",
-   "text": "Der frühere Istanbuler Bürgermeister sitzt seit mittlerweile mehr als anderthalb Jahren in Haft.",
-   "date": "2026-12-22T13:28:56.700+01:00"
-  },
-  {
-   "title": "Ein heikler Antrittsbesuch für Israels neuen Premier",
-   "topline": "Eisenkot trifft Trump",
-   "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch - und dämpfte die Erwartungen.",
-   "date": "2026-12-22T12:47:00.671+01:00"
   }
  ],
  "region": [
+  {
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-23T01:49:32.825+01:00"
+  },
+  {
+   "title": "Frauen betäubt und vergewaltigt? Heute Urteil gegen 39-Jährigen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-23T00:01:06.791+01:00"
+  },
   {
    "title": "Brummendes LNG-Terminal: Betreiber schaltet Teil der Anlage ab",
    "topline": "Niedersachsen",
@@ -37,31 +49,10 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-22T21:15:56.200+01:00"
-  },
-  {
-   "title": "\"Horsti\" bekommt neue Zähne: Warum Zahnersatz für Pferde wichtig ist",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-22T21:08:32.183+01:00"
-  },
-  {
-   "title": "Bewölkt und regnerisch: So wird das Wetter an Weihnachten im Norden",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-22T20:44:26.003+01:00"
   }
  ],
  "markt": {
   "eurusd": 1.069
  },
- "geschichte": [
-  {
-   "year": 2001,
-   "text": "Nach der Bonner Verein­barung wird Hamid Karzai in Kabul zum Chef der afghanischen Über­gangs­regierung ernannt."
-  },
-  {
-   "year": 1711,
-   "text": "Karl VI. wird in Frankfurt zum römisch-deutschen Kaiser gekrönt."
-  }
- ]
+ "geschichte": []
 }
