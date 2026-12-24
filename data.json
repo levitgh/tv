@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Viele Tote nach schweren Regenfällen in Kinshasa",
+   "topline": "Demokratische Republik Kongo",
+   "text": "Mindestens 115 Menschen sind in den vergangenen Tagen nach unwetterartigen Regenfällen gestorben.",
+   "date": "2026-12-24T21:11:33.495+01:00"
+  },
+  {
+   "title": "\"Nur der Hund ist mir von meiner Frau geblieben\"",
+   "topline": "Nach Evakuierung aus Oleschky",
+   "text": "Iwan Filipows Frau wurde in Oleschky beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert.",
+   "date": "2026-12-24T19:00:35.749+01:00"
+  },
+  {
    "title": "Waffenruhe scheint weitgehend zu halten",
    "topline": "Krieg gegen die Ukraine",
    "text": "Sowohl die Ukraine als auch Russland melden jedoch Verstöße gegen die vereinbarte Feuerpause.",
@@ -11,26 +23,20 @@
    "topline": "Folgen von El Niño",
    "text": "In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen.",
    "date": "2026-12-24T17:17:52.859+01:00"
-  },
-  {
-   "title": "Gericht verbietet Meta-Brillen in den Niederlanden",
-   "topline": "Wegen Datenschutzbedenken",
-   "text": "Die mit Kamera und Mikrofon ausgestatteten Brillen bedrohten die Privatsphäre der Menschen, so das Gericht.",
-   "date": "2026-12-24T15:16:26.264+01:00"
-  },
-  {
-   "title": "Die Pfadfinder trommeln wieder",
-   "topline": "Weihnachten in Bethlehem",
-   "text": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem - der Geburtsstadt Jesu - wieder Weihnachten gefeiert.",
-   "date": "2026-12-24T15:01:08.897+01:00"
   }
  ],
  "region": [
   {
-   "title": "Weihnachtsbotschaft: Das Unbegreifliche bleibt wichtig",
+   "title": "Weihnachtsbotschaft: Niedersachsens Kirchen für weniger Hass und Angst",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-24T17:00:00.007+01:00"
+   "date": "2026-12-24T22:00:00.484+01:00"
+  },
+  {
+   "title": "Mann in Braunschweig durch Schuss lebensgefährlich verletzt",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-24T19:27:00.535+01:00"
   },
   {
    "title": "Tafeln in Niedersachsen und Bremen unterstützen 200.000 Menschen",
@@ -43,12 +49,6 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-24T14:03:18.446+01:00"
-  },
-  {
-   "title": "Weihnachten in Niedersachsen: Gehen Sie in die Kirche?",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-24T13:21:11.260+01:00"
   }
  ],
  "markt": {
