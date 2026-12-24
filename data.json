@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+   "topline": "US-Präsident Trump",
+   "text": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China.",
+   "date": "2026-12-24T01:57:06.607+01:00"
+  },
+  {
+   "title": "Kiew und Moskau warnen sich gegenseitig",
+   "topline": "Mehrtägige Waffenruhe",
+   "text": "Zuvor gab es massive russische Angriffe auf ukrainische Städte.",
+   "date": "2026-12-23T23:45:50.470+01:00"
+  },
+  {
    "title": "Südamerika kämpft mit Auswirkungen von El Niño",
    "topline": "Starkregen und Überflutungen",
    "text": "In Paraguay mussten Zehntausende ihre Häuser verlassen. Auch Erdrutsche forderten Menschenleben.",
@@ -11,18 +23,6 @@
    "topline": "Nach Streit um Termin",
    "text": "Ursprünglich sollte die zweite Runde der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden.",
    "date": "2026-12-23T18:11:52.181+01:00"
-  },
-  {
-   "title": "Weihnachten bringt die Menschen in Nazareth zusammen",
-   "topline": "Israel",
-   "text": "Die Spuren des Krieges in Gaza und wachsende Kriminalität trüben die Weihnachtsstimmung.",
-   "date": "2026-12-23T17:33:28.790+01:00"
-  },
-  {
-   "title": "\"Das hindert uns, Weihnachtsfreude zu empfinden\"",
-   "topline": "Christen in Syrien",
-   "text": "Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich nicht.",
-   "date": "2026-12-23T17:29:02.735+01:00"
   }
  ],
  "region": [
@@ -54,5 +54,14 @@
  "markt": {
   "eurusd": 1.0678
  },
- "geschichte": []
+ "geschichte": [
+  {
+   "year": 1976,
+   "text": "Der Politiker Jean de Broglie wird in Paris auf offener Straße erschossen."
+  },
+  {
+   "year": 1851,
+   "text": "Ein Feuer vernichtet in der Library of Congress in Washington, D.C. 35.000 Bücher und andere Einrich­tungs­gegen­stände."
+  }
+ ]
 }
