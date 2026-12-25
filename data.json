@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Papst Leo XIV. ruft zu Frieden in der Welt auf",
+   "topline": "Christmette im Petersdom",
+   "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert.",
+   "date": "2026-12-25T02:00:15.914+01:00"
+  },
+  {
+   "title": "Südamerika erwartet weitere Überschwemmungen",
+   "topline": "Folgen von El Niño",
+   "text": "In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen.",
+   "date": "2026-12-25T01:40:22.720+01:00"
+  },
+  {
    "title": "Viele Tote nach schweren Regenfällen in Kinshasa",
    "topline": "Demokratische Republik Kongo",
    "text": "Mindestens 115 Menschen sind in den vergangenen Tagen nach unwetterartigen Regenfällen gestorben.",
@@ -11,18 +23,6 @@
    "topline": "Nach Evakuierung aus Oleschky",
    "text": "Iwan Filipows Frau wurde in Oleschky beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert.",
    "date": "2026-12-24T19:00:35.749+01:00"
-  },
-  {
-   "title": "Waffenruhe scheint weitgehend zu halten",
-   "topline": "Krieg gegen die Ukraine",
-   "text": "Sowohl die Ukraine als auch Russland melden jedoch Verstöße gegen die vereinbarte Feuerpause.",
-   "date": "2026-12-24T17:31:03.210+01:00"
-  },
-  {
-   "title": "Südamerika erwartet weitere Überschwemmungen",
-   "topline": "Folgen von El Niño",
-   "text": "In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen.",
-   "date": "2026-12-24T17:17:52.859+01:00"
   }
  ],
  "region": [
@@ -56,12 +56,20 @@
  },
  "geschichte": [
   {
-   "year": 1976,
-   "text": "Der Politiker Jean de Broglie wird in Paris auf offener Straße erschossen."
+   "year": 2021,
+   "text": "Das James-Webb-Weltraumteleskop wird im Raumfahrtzentrum Guayana zu seiner erdfernen Umlaufbahn um den Lagrange-Punkt L2 gestartet."
   },
   {
-   "year": 1851,
-   "text": "Ein Feuer vernichtet in der Library of Congress in Washington, D.C. 35.000 Bücher und andere Einrich­tungs­gegen­stände."
+   "year": 1926,
+   "text": "Taishō, der 123. Tennō von Japan, stirbt."
+  },
+  {
+   "year": 1876,
+   "text": "Muhammad Ali Jinnah, langjähriger Präsident der Muslimliga und 1947 Gründer des Staates Pakistan, kommt zur Welt."
+  },
+  {
+   "year": 336,
+   "text": "Gemäß dem Chronographen von 354 wird in Rom erstmals am 25. Dezember die Geburt Jesu gefeiert."
   }
  ]
 }
