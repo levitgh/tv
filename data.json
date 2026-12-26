@@ -1,31 +1,37 @@
 {
  "welt": [
   {
+   "title": "Machtprobe mit schwerbewaffneter Miliz im Irak",
+   "topline": "Drohung gegen US-Botschaft",
+   "text": "Wegen einer Drohung der Kataib Hisbollah sind irakische Sicherheitskräfte in höchster Gefechtsbereitschaft.",
+   "date": "2026-12-26T18:01:02.260+01:00"
+  },
+  {
+   "title": "Erneut Proteste gegen die Regierung erwartet",
+   "topline": "Israel",
+   "text": "In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier warnen vor einem Bürgerkrieg.",
+   "date": "2026-12-26T17:43:58.094+01:00"
+  },
+  {
+   "title": "Selenskyj warnt vor neuen russischen Angriffen",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert.",
+   "date": "2026-12-26T16:56:28.727+01:00"
+  },
+  {
    "title": "Zahl der Ebola-Toten steigt auf mehr als 7.000",
    "topline": "DR Kongo",
    "text": "Mehr als 7.000 Menschen sind bisher wegen Ebola in der DR Kongo gestorben.",
    "date": "2026-12-26T13:10:16.580+01:00"
-  },
-  {
-   "title": "US-Drohungen inmitten der Krise in Kuba",
-   "topline": "Sorgen vor Militäreinsatz",
-   "text": "Die Menschen auf Kuba kämpfen gegen die Wirtschaftskrise, die Sorgen vor einem US-Militäreinsatz wachsen.",
-   "date": "2026-12-26T12:27:32.582+01:00"
-  },
-  {
-   "title": "Russland greift erneut Kiew mit Raketen an",
-   "topline": "Nach Ende der Waffenruhe",
-   "text": "Die Waffenruhe ist erst seit Kurzem vorbei - und schon schlagen russische Raketen in Kiew ein.",
-   "date": "2026-12-26T10:18:59.734+01:00"
-  },
-  {
-   "title": "Mindestens 17 Tote durch Erdrutsche in Ecuador",
-   "topline": "Starke Regenfälle",
-   "text": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt.",
-   "date": "2026-12-26T10:03:27.464+01:00"
   }
  ],
  "region": [
+  {
+   "title": "Datenleck bei Firma aus Niedersachsen: AfD-Mailverteiler betroffen?",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-26T16:32:36.030+01:00"
+  },
   {
    "title": "Wetter im Norden: Stürmische Böen an der Küste und im Harz",
    "topline": "Niedersachsen",
@@ -43,12 +49,6 @@
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-26T11:16:39.645+01:00"
-  },
-  {
-   "title": "Betrunkener Randalierer demoliert Autos und Haustür in Stade",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-26T09:30:35.651+01:00"
   }
  ],
  "markt": {
