@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Lawinengefahr und abgeschnittene Orte",
+   "topline": "Schneefall in Österreich",
+   "text": "Es wird bis zu einem Meter Neuschnee erwartet, dazu eine hohe Lawinengefahr..",
+   "date": "2026-12-26T00:53:00.291+01:00"
+  },
+  {
+   "title": "Weihnachts-Feuerpause bringt etwas Ruhe",
+   "topline": "Krieg gegen die Ukraine",
+   "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen.",
+   "date": "2026-12-25T22:40:36.491+01:00"
+  },
+  {
    "title": "Sorgenvoller Blick auf viele Wahlen",
    "topline": "EU",
    "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen.",
@@ -11,18 +23,6 @@
    "topline": "Charles' Weihnachtsansprache",
    "text": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung.",
    "date": "2026-12-25T19:41:30.327+01:00"
-  },
-  {
-   "title": "\"Es handelt sich um einen russischen Marschflugkörper\"",
-   "topline": "Finnischer Grenzschutz",
-   "text": "Laut finnischem Grenzschutz handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper.",
-   "date": "2026-12-25T19:09:04.745+01:00"
-  },
-  {
-   "title": "Papst beklagt \"Finsternis der zahlreichen Konflikte\"",
-   "topline": "Leo XIV. zu Weihnachten",
-   "text": "In seiner Ansprache erinnert der Papst an das Leid von Kindern in Konflikten - und was es aus seiner Sicht für Frieden braucht.",
-   "date": "2026-12-25T15:57:35.982+01:00"
   }
  ],
  "region": [
@@ -56,20 +56,20 @@
  },
  "geschichte": [
   {
-   "year": 2021,
-   "text": "Das James-Webb-Weltraumteleskop wird im Raumfahrtzentrum Guayana zu seiner erdfernen Umlaufbahn um den Lagrange-Punkt L2 gestartet."
+   "year": 1991,
+   "text": "Michail Gorbatschow tritt von seinem Amt als Staats­präsident zurück und be­siegelt damit die Auf­lösung der Sowjetunion."
   },
   {
-   "year": 1926,
-   "text": "Taishō, der 123. Tennō von Japan, stirbt."
+   "year": 1931,
+   "text": "In den Vereinigten Staaten feiert George Fitzmaurices Spiel­film Mata Hari mit Greta Garbo in der Titel­rolle Premiere."
   },
   {
-   "year": 1876,
-   "text": "Muhammad Ali Jinnah, langjähriger Präsident der Muslimliga und 1947 Gründer des Staates Pakistan, kommt zur Welt."
+   "year": 1606,
+   "text": "Am englischen Hof findet die älteste belegte Auf­führung von William Shakespeares Drama The Tragedie of King Lear statt."
   },
   {
-   "year": 336,
-   "text": "Gemäß dem Chronographen von 354 wird in Rom erstmals am 25. Dezember die Geburt Jesu gefeiert."
+   "year": 1476,
+   "text": "Galeazzo Maria Sforza, seit 1466 Herzog von Mai­land, wird in der Basilika Santo Stefano Maggiore von drei Adeligen ermordet."
   }
  ]
 }
