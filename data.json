@@ -4,25 +4,25 @@
    "title": "Neue Proteste gegen Regierung in Israel",
    "topline": "Rechtsgerichtete Demos",
    "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straßen gegangen, wieder kam es zu Ausschreitungen.",
-   "date": "2026-12-26T22:00:34.083+01:00"
+   "date": "2026-12-27T02:54:06.075+01:00"
+  },
+  {
+   "title": "Einigung auf OSZE-Vorsitz in letzter Minute",
+   "topline": "Sitzung des ständigen Rats",
+   "text": "Kurz vor Jahresende der Durchbruch: Die OSZE hat sich auf vier Staaten für den Vorsitz der Organisation geeinigt.",
+   "date": "2026-12-27T02:45:48.177+01:00"
+  },
+  {
+   "title": "Israel greift erstmals wieder nahe Beirut an",
+   "topline": "Libanon",
+   "text": "Laut israelischer Armee galt der Luftangriff dem Stabschef der Hisbollah.",
+   "date": "2026-12-27T00:53:19.753+01:00"
   },
   {
    "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden",
    "topline": "Nigeria",
    "text": "In dem Land verteilen Wohlhabende zu Feiertagen häufig Lebensmittel an Bedürftige - der Andrang ist oft groß.",
    "date": "2026-12-26T20:45:20.979+01:00"
-  },
-  {
-   "title": "Selenskyj warnt vor neuen russischen Angriffen",
-   "topline": "Krieg gegen die Ukraine",
-   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert.",
-   "date": "2026-12-26T20:15:12.605+01:00"
-  },
-  {
-   "title": "Machtprobe mit schwerbewaffneter Miliz im Irak",
-   "topline": "Drohung gegen US-Botschaft",
-   "text": "Wegen einer Drohung der Kataib Hisbollah sind irakische Sicherheitskräfte in höchster Gefechtsbereitschaft.",
-   "date": "2026-12-26T18:01:02.260+01:00"
   }
  ],
  "region": [
@@ -56,20 +56,16 @@
  },
  "geschichte": [
   {
-   "year": 1991,
-   "text": "Michail Gorbatschow tritt von seinem Amt als Staats­präsident zurück und be­siegelt damit die Auf­lösung der Sowjetunion."
+   "year": 1951,
+   "text": "Beim Flugunfall bei Namzew kommen alle zwanzig Personen eines inner­sowjetischen Linien­flugs ums Leben."
   },
   {
-   "year": 1931,
-   "text": "In den Vereinigten Staaten feiert George Fitzmaurices Spiel­film Mata Hari mit Greta Garbo in der Titel­rolle Premiere."
+   "year": 1926,
+   "text": "Zehn Tage nach Antanas Smetonas Rechts­putsch werden in Kaunas führende litauische Kommunisten um Karolis Požėla erschossen."
   },
   {
-   "year": 1606,
-   "text": "Am englischen Hof findet die älteste belegte Auf­führung von William Shakespeares Drama The Tragedie of King Lear statt."
-  },
-  {
-   "year": 1476,
-   "text": "Galeazzo Maria Sforza, seit 1466 Herzog von Mai­land, wird in der Basilika Santo Stefano Maggiore von drei Adeligen ermordet."
+   "year": 1901,
+   "text": "In Schöne­berg bei Berlin kommt die Schau­spielerin und Sängerin Marlene Dietrich (Der blaue Engel, Zeugin der Anklage) zur Welt."
   }
  ]
 }
