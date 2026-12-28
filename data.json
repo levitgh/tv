@@ -1,6 +1,12 @@
 {
  "welt": [
   {
+   "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+   "topline": "Kandidat der Studentenliste",
+   "text": "Der Kandidat der Studentenliste hat sich in Serbien offenbar bei der Wahl für das höchste Staatsamt durchgesetzt.",
+   "date": "2026-12-28T00:36:34.919+01:00"
+  },
+  {
    "title": "Kommt es zu einer Eskalation zwischen den USA und Kuba?",
    "topline": "Verstärkte Militärpräsenz",
    "text": "Die Trump-Regierung erhöht den Druck auf Kubas Führung. Was auf einen Militäreinsatz hindeutet - und was nicht.",
@@ -17,12 +23,6 @@
    "topline": "Zentralafrika",
    "text": "Bei einer Massenpanik bei einem Konzert in Kamerun kam es zu mehr als 20 Toten und weiteren Verletzten.",
    "date": "2026-12-27T19:56:23.810+01:00"
-  },
-  {
-   "title": "Eisenkot und Herzog verurteilen Gewalt",
-   "topline": "Sicherheitsrat Israels berät",
-   "text": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt.",
-   "date": "2026-12-27T19:14:03.212+01:00"
   }
  ],
  "region": [
@@ -56,16 +56,24 @@
  },
  "geschichte": [
   {
-   "year": 1951,
-   "text": "Beim Flugunfall bei Namzew kommen alle zwanzig Personen eines inner­sowjetischen Linien­flugs ums Leben."
+   "year": 1976,
+   "text": "Das ZDF strahlt die erste Folge des Abenteuer­vierteilers Michael Strogoff mit Raimund Harmstorf in der Titel­rolle aus."
   },
   {
    "year": 1926,
-   "text": "Zehn Tage nach Antanas Smetonas Militär­putsch werden in Kaunas führende litauische Kommunisten um Karolis Požėla erschossen."
+   "text": "Im usbekischen Samarqand kommt die Schaschmaqam-Musikerin Fatima Kuinova zur Welt."
   },
   {
-   "year": 1901,
-   "text": "In Schöne­berg bei Berlin kommt die Schau­spielerin und Sängerin Marlene Dietrich (Der blaue Engel, Zeugin der Anklage) zur Welt."
+   "year": 1926,
+   "text": "Niamey löst Zinder als Haupt­stadt der franzö­si­schen Kolonie Niger ab."
+  },
+  {
+   "year": 1926,
+   "text": "Die Deutsche Schiff- und Maschinenbau Aktien­gesellschaft entsteht."
+  },
+  {
+   "year": 1886,
+   "text": "Josephine Cochrane erhält Patent­schutz für ihre Geschirr­spül­maschine."
   }
  ]
 }
