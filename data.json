@@ -1,54 +1,54 @@
 {
  "welt": [
   {
+   "title": "Kubas Präsident schließt Gespräche unter Zwang aus",
+   "topline": "Nach US-Angriffen",
+   "text": "In einer kämpferischen Rede wies Díaz-Canel Vorwürfe zurück, sein Land stelle eine Bedrohung für die USA dar.",
+   "date": "2026-12-29T02:33:06.828+01:00"
+  },
+  {
+   "title": "Wieso Trump gerade jetzt Kuba angreift",
+   "topline": "USA",
+   "text": "In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+   "date": "2026-12-28T20:02:28.174+01:00"
+  },
+  {
+   "title": "Putin spricht von \"technischer Störung\"",
+   "topline": "Russischer Marschflugkörper in Finnland",
+   "text": "Russlands Präsident Putin hat das Eindringen eines Marschflugkörpers in den finnischen Luftraum bedauert.",
+   "date": "2026-12-28T19:57:36.286+01:00"
+  },
+  {
    "title": "Kommission soll sich mit Krawallen in Israel befassen",
    "topline": "Nach Protesten gegen Regierung Eisenkot",
    "text": "Ministerpräsident Eisenkot ordnete die Einrichtung einer Kommission an, die sich mit Ausschreitungen befassen soll.",
    "date": "2026-12-28T18:22:16.061+01:00"
-  },
-  {
-   "title": "Für Trump war der Angriff ein \"voller Erfolg\"",
-   "topline": "US-Militärschlag in Kuba",
-   "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch Drohnen begründet.",
-   "date": "2026-12-28T17:41:17.612+01:00"
-  },
-  {
-   "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-   "topline": "Deutsche Reaktionen auf Kuba-Angriff",
-   "text": "Nach dem US-Militärschlag gegen Ziele in Kuba ruft die Bundesregierung zur Deeskalation auf.",
-   "date": "2026-12-28T17:06:19.244+01:00"
-  },
-  {
-   "title": "Fico wirbt in Moskau für Nähe zu Russland",
-   "topline": "Treffen mit Putin im Kreml",
-   "text": "Der slowakische Regierungschef Fico hat Putin in Moskau getroffen. In der Heimat gibt es scharfe Kritik.",
-   "date": "2026-12-28T15:16:50.531+01:00"
   }
  ],
  "region": [
   {
-   "title": "Alfeld: Mann attackiert Frauen mit Beil",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-28T18:50:34.867+01:00"
+   "date": "2026-12-29T00:05:28.934+01:00"
   },
   {
-   "title": "Versuchter Mord an Weihnachten? Frau sitzt in U-Haft",
+   "title": "Das hat den Nordwesten im Land bewegt",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-28T18:22:40.987+01:00"
+   "date": "2026-12-28T20:33:33.158+01:00"
+  },
+  {
+   "title": "Wetter im Norden: Fällt der Jahreswechsel ins Wasser?",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-28T20:30:56.899+01:00"
   },
   {
    "title": "Hilfe per Video: Wie Telenotärzte in Meppen Einsätze verändern",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-28T18:09:42.897+01:00"
-  },
-  {
-   "title": "Mit 4,33 Promille hinterm Steuer: Polizei stoppt Autofahrerin",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-28T17:28:54.603+01:00"
+   "date": "2026-12-28T20:25:52.887+01:00"
   }
  ],
  "markt": {
@@ -56,24 +56,8 @@
  },
  "geschichte": [
   {
-   "year": 1976,
-   "text": "Das ZDF strahlt die erste Folge des Abenteuer­vierteilers Michael Strogoff mit Raimund Harmstorf in der Titel­rolle aus."
-  },
-  {
-   "year": 1926,
-   "text": "Im usbekischen Samarqand kommt die Schaschmaqam-Musikerin Fatima Kuinova (Bild) zur Welt."
-  },
-  {
-   "year": 1926,
-   "text": "Niamey löst Zinder als Haupt­stadt der franzö­si­schen Kolonie Niger ab."
-  },
-  {
-   "year": 1926,
-   "text": "Die Deutsche Schiff- und Maschinenbau Aktien­gesellschaft entsteht."
-  },
-  {
-   "year": 1886,
-   "text": "Josephine Cochrane erhält Patent­schutz für ihre Geschirr­spül­maschine."
+   "year": 1226,
+   "text": "Die „Stiftskirche St. Blasii und St. Johannis des Täufers“, der heutige Braunschweiger Dom, wird geweiht."
   }
  ]
 }
