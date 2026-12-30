@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Mahnungen, Kritik und Rechtfertigungen",
+   "topline": "UN-Sicherheitsrat zu Kuba",
+   "text": "Wieder einmal gab es Kritik am militärischen Vorgehen der Trump-Regierung - auch von Verbündeten.",
+   "date": "2026-12-30T03:49:12.151+01:00"
+  },
+  {
+   "title": "Was Trumps Kuba-Vorgehen für Rubio bedeutet",
+   "topline": "US-Außenminister",
+   "text": "Rubio gilt in Sachen Kuba als vorsichtig - auch weil Trumps Pläne seinen Ambitionen schaden könnten.",
+   "date": "2026-12-30T01:39:41.609+01:00"
+  },
+  {
    "title": "Erfolgreicher Außeneinsatz an Raumstation ISS",
    "topline": "Kühlpumpe repariert",
    "text": "Insgesamt drei Mal mussten sich zwei Astronauten nach draußen wagen, um das Kühlsystem zu reparieren.",
@@ -11,18 +23,6 @@
    "topline": "UN-Sicherheitsrat",
    "text": "Die USA bleiben im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut.",
    "date": "2026-12-29T21:24:21.796+01:00"
-  },
-  {
-   "title": "In welchen Ländern privates Böllern verboten ist",
-   "topline": "Von den Niederlanden bis Australien",
-   "text": "Wie gehen andere Staaten an Silvester mit dem privaten Böllern um? Ein Überblick.",
-   "date": "2026-12-29T16:58:36.164+01:00"
-  },
-  {
-   "title": "Feijóo mit Regierungsbildung in Spanien beauftragt",
-   "topline": "Chef der konservativen Volkspartei",
-   "text": "Der Konservative Feijóo dürfte Spaniens neuer Regierungschef werden - mit Unterstützung der Partei Vox.",
-   "date": "2026-12-29T16:38:52.858+01:00"
   }
  ],
  "region": [
@@ -54,10 +54,5 @@
  "markt": {
   "eurusd": 1.0662
  },
- "geschichte": [
-  {
-   "year": 1226,
-   "text": "Die „Stiftskirche St. Blasii und St. Johannis des Täufers“, der heutige Braunschweiger Dom, wird geweiht."
-  }
- ]
+ "geschichte": []
 }
