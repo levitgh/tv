@@ -1,6 +1,18 @@
 {
  "welt": [
   {
+   "title": "Tausende Vermisste und Tote auf Fluchtrouten übers Meer",
+   "topline": "UNHCR-Statistik für 2026",
+   "text": "Besonders gefährlich bleibt das Mittelmeer. Dort wurden in diesem Jahr 1.133 Menschen als tot oder vermisst gemeldet.",
+   "date": "2026-12-31T01:03:17.986+01:00"
+  },
+  {
+   "title": "Neue Waffenruhe in der Ukraine in Kraft getreten",
+   "topline": "Russischer Angriffskrieg",
+   "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Kurz vorher gab es aber heftige Angriffe.",
+   "date": "2026-12-30T22:17:57.039+01:00"
+  },
+  {
    "title": "Wie die EU größer werden soll",
    "topline": "Beitrittsverhandlungen",
    "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen.",
@@ -11,48 +23,49 @@
    "topline": "Wichtige Vertreter der Führung",
    "text": "Die USA drängen nach dem Militärschlag auf einen Regimewechsel in Kuba, doch wer hat dort überhaupt das Sagen?",
    "date": "2026-12-30T16:58:29.156+01:00"
-  },
-  {
-   "title": "Neue Welle von Cyberangriffen trifft Frankreich",
-   "topline": "Nationalversammlung betroffen",
-   "text": "Ein großer Hackerangriff hatte staatliche französische Dienste, auch die Nationalversammlung, getroffen.",
-   "date": "2026-12-30T16:52:53.436+01:00"
-  },
-  {
-   "title": "Russische Angriffswelle vor der Feuerpause",
-   "topline": "Krieg gegen die Ukraine",
-   "text": "Heute sollen Gefangene ausgetauscht werden.",
-   "date": "2026-12-30T16:37:06.527+01:00"
   }
  ],
  "region": [
   {
-   "title": "Gewalt gegen Feuerwehr und Rettungsdienst: Zahlen auf Höchststand",
+   "title": "Sturmböen, Regen - und Schnee im Harz: Das Wetter zu Silvester",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-30T19:21:01.516+01:00"
-  },
-  {
-   "title": "Vorlage Datawrapper-Übergabe",
-   "topline": "",
-   "text": "",
-   "date": "2026-12-30T19:17:30.146+01:00"
+   "date": "2026-12-30T21:43:38.897+01:00"
   },
   {
    "title": "Böllerverbote in Niedersachsen: Was gilt wo?",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-30T19:13:18.581+01:00"
+   "date": "2026-12-30T21:29:05.602+01:00"
   },
   {
-   "title": "Mehr als 100 Kilogramm - Polizei stellt Feuerwerk sicher",
+   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-30T17:24:09.623+01:00"
+   "date": "2026-12-30T21:17:26.837+01:00"
+  },
+  {
+   "title": "Feuerwerk: In Niedersachsen gekauft - an der Grenze beschlagnahmt",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-30T20:31:08.523+01:00"
   }
  ],
  "markt": {
   "eurusd": 1.0597
  },
- "geschichte": []
+ "geschichte": [
+  {
+   "year": 1951,
+   "text": "Der Fracht­dampfer Irene Oldendorff sinkt in der Ems­mündung, wobei alle 22 Besat­zungs­mitglieder und ein Lotse ums Leben kommen."
+  },
+  {
+   "year": 1926,
+   "text": "Die Stummfilm-Komödie Der General mit Buster Keaton in der Haupt­rolle wird in Tokio urauf­geführt."
+  },
+  {
+   "year": 1751,
+   "text": "In Romeno kommt Johann Baptist Lampi zur Welt; er wird als Porträt­maler haupt­sächlich in Wien, Warschau und Peters­burg tätig sein."
+  }
+ ]
 }
