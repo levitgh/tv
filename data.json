@@ -1,54 +1,54 @@
 {
  "welt": [
   {
+   "title": "Wenn am Times Square die Kugel ins neue Jahr fällt",
+   "topline": "Silvesterfeier in New York",
+   "text": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab.",
+   "date": "2026-12-31T05:25:46.704+01:00"
+  },
+  {
+   "title": "Das Verhandlungskalkül mit dem Kapital",
+   "topline": "Nach US-Angriff auf Kuba",
+   "text": "Die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen.",
+   "date": "2026-12-31T05:10:29.997+01:00"
+  },
+  {
+   "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+   "topline": "Warnungen des US-Wetterdienstes",
+   "text": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien hinweg.",
+   "date": "2026-12-31T03:44:43.174+01:00"
+  },
+  {
    "title": "Tausende Vermisste und Tote auf Fluchtrouten übers Meer",
    "topline": "UNHCR-Statistik für 2026",
    "text": "Besonders gefährlich bleibt das Mittelmeer. Dort wurden in diesem Jahr 1.133 Menschen als tot oder vermisst gemeldet.",
    "date": "2026-12-31T01:03:17.986+01:00"
-  },
-  {
-   "title": "Neue Waffenruhe in der Ukraine in Kraft getreten",
-   "topline": "Russischer Angriffskrieg",
-   "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Kurz vorher gab es aber heftige Angriffe.",
-   "date": "2026-12-30T22:17:57.039+01:00"
-  },
-  {
-   "title": "Wie die EU größer werden soll",
-   "topline": "Beitrittsverhandlungen",
-   "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen.",
-   "date": "2026-12-30T18:13:37.624+01:00"
-  },
-  {
-   "title": "Wer hat welche Macht in Kuba?",
-   "topline": "Wichtige Vertreter der Führung",
-   "text": "Die USA drängen nach dem Militärschlag auf einen Regimewechsel in Kuba, doch wer hat dort überhaupt das Sagen?",
-   "date": "2026-12-30T16:58:29.156+01:00"
   }
  ],
  "region": [
   {
-   "title": "Sturmböen, Regen - und Schnee im Harz: Das Wetter zu Silvester",
+   "title": "Sturmböen, Regen - und Schnee im Harz: Das Wetter zum Jahreswechsel",
    "topline": "Niedersachsen",
    "text": "",
-   "date": "2026-12-30T21:43:38.897+01:00"
+   "date": "2026-12-31T07:25:14.753+01:00"
+  },
+  {
+   "title": "Wegen Bauarbeiten: Ausfälle bei der S-Bahn rund um Hannover",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-31T05:59:00.016+01:00"
+  },
+  {
+   "title": "Monatelang Ersatzbusse zwischen Osnabrück und Wellendorf",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2026-12-31T05:58:00.009+01:00"
   },
   {
    "title": "Böllerverbote in Niedersachsen: Was gilt wo?",
    "topline": "Niedersachsen",
    "text": "",
    "date": "2026-12-30T21:29:05.602+01:00"
-  },
-  {
-   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-30T21:17:26.837+01:00"
-  },
-  {
-   "title": "Feuerwerk: In Niedersachsen gekauft - an der Grenze beschlagnahmt",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2026-12-30T20:31:08.523+01:00"
   }
  ],
  "markt": {
