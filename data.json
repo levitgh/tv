@@ -4,7 +4,7 @@
    "title": "\"Warum habe ich dort unten überlebt und sie nicht?\"",
    "topline": "Gedenken an Opfer in Crans-Montana",
    "text": "Bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer des Brandes in Crans-Montana.",
-   "date": "2027-01-01T17:36:28.859+01:00"
+   "date": "2027-01-01T18:45:53.306+01:00"
   },
   {
    "title": "Tabak-Verkaufsverbot in Großbritannien für jüngere Jahrgänge",
@@ -27,28 +27,28 @@
  ],
  "region": [
   {
+   "title": "Geflügelpest: Stallpflicht in Oldenburg und im Landkreis Ammerland",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2027-01-02T00:01:00.126+01:00"
+  },
+  {
+   "title": "Neujahrsansprache Olaf Lies: Nicht von Wut und Angst treiben lassen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2027-01-01T20:00:00.009+01:00"
+  },
+  {
+   "title": "Silvesterlotto: Eine Million Euro für Spieler aus Niedersachsen",
+   "topline": "Niedersachsen",
+   "text": "",
+   "date": "2027-01-01T19:39:48.910+01:00"
+  },
+  {
    "title": "Silvester-Bilanz: Ein Toter und Angriffe auf Einsatzkräfte",
    "topline": "Niedersachsen",
    "text": "",
    "date": "2027-01-01T18:00:31.622+01:00"
-  },
-  {
-   "title": "Zum neuen Jahr ins kühle Nass: Anbaden in Niedersachsen",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2027-01-01T17:53:52.586+01:00"
-  },
-  {
-   "title": "NDR Niedersachsen: Unsere Themen bei Instagram!",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2027-01-01T16:24:04.587+01:00"
-  },
-  {
-   "title": "Wetter im Norden: Ungemütlich mit Aussicht auf etwas Sonne",
-   "topline": "Niedersachsen",
-   "text": "",
-   "date": "2027-01-01T15:55:50.211+01:00"
   }
  ],
  "markt": {
@@ -56,16 +56,20 @@
  },
  "geschichte": [
   {
-   "year": 1997,
-   "text": "Der US-amerikanische Singer-Song­writer Townes Van Zandt, ein Vor­reiter des Alternative Country, stirbt."
+   "year": 2002,
+   "text": "Als fünfter Präsident innerhalb von 13 Tagen tritt Eduardo Duhalde während der Argentinien-Krise sein Amt an."
   },
   {
-   "year": 1877,
-   "text": "Die britische Monarchin Victoria wird in Delhi als Kaiserin von Indien proklamiert."
+   "year": 1977,
+   "text": "In Nyahururu, Kenia, kommt die Mittel­strecken­läuferin Naomi Mugo zur Welt."
   },
   {
-   "year": 1752,
-   "text": "Die Quäkerin Betsy Ross (Bild), der Legende nach die Näherin der ersten Flagge der Vereinigten Staaten, kommt in Philadelphia zur Welt."
+   "year": 1977,
+   "text": "Erroll Garner, der mit Concert by the Sea eines der erfolg­reichsten Jazz­alben seiner Zeit ver­öffentlichte, stirbt."
+  },
+  {
+   "year": 1942,
+   "text": "Im Zweiten Weltkrieg besetzen Truppen Japans Manila, die Hauptstadt der Philippinen."
   }
  ]
 }
